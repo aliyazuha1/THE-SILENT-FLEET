@@ -1,0 +1,34 @@
+﻿outage_hours: Kruskal-Wallis H=52.6 p=2.2e-07 | eta^2 (area explains) = 1.00
+outage_events: Kruskal-Wallis H=52.1 p=2.7e-07 | eta^2 (area explains) = 1.00
+outage_median_min: Kruskal-Wallis H=50.7 p=4.8e-07 | eta^2 (area explains) = 0.98
+permutation p (outage_hours eta^2): 0.0 obs 0.997 perm95 0.346
+
+signals sample:
+            pv_p995_w  pv_p995_ratio  e04_last60d  imb_max_last30  imb_max_last14  outage_soc_start_mean  outage_night_share  outage_evening_share  outage_battery_dsg_share
+device_id                                                                                                                                                                  
+SV-0014       1844.0           0.74            0            70.0            70.0                  48.76                0.32                  0.26                      0.51
+SV-0034        485.0           0.81            0            57.0            57.0                  21.23                0.43                  0.29                      0.76
+SV-0024       1459.0           0.73            0            49.0            49.0                  76.90                0.44                  0.34                      0.49
+SV-0023        787.0           0.79            0            74.0            61.0                  24.19                0.41                  0.29                      0.63
+SV-0010       2369.0           0.79            0             NaN             NaN                    NaN                0.33                  0.33                       NaN
+SV-0040       4115.0           0.82            0             NaN             NaN                    NaN                0.46                  0.35                       NaN
+SV-0030       2032.0           0.81            0            79.0            78.0                  25.34                0.43                  0.31                      0.79
+SV-0019       1592.0           0.40            0            74.0            74.0                  61.09                0.41                  0.23                      0.42
+
+units with imbalance spike last 30d >=80 mV: ['SV-0044', 'SV-0007'] | E04 in last 60d: []
+pv p995 ratio low (<0.7):
+            pv_p995_w  pv_p995_ratio
+device_id                          
+SV-0019       1592.0           0.40
+SV-0017        840.0           0.56
+SV-0044       1005.0           0.67
+SV-0035       2028.0           0.68
+SV-0018        177.0           0.06
+SV-0013       1633.0           0.41
+SV-0021        450.0           0.15
+SV-0002         67.0           0.02
+SV-0028       2026.0           0.68
+SV-0004       1645.0           0.41
+SV-0037       2084.0           0.69
+SV-0008       2078.0           0.69
+SV-0038        844.0           0.56

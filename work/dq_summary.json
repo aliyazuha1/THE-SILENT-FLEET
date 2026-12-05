@@ -1,0 +1,31 @@
+{
+  "units": 54,
+  "rows_clean": 5650471,
+  "rows_raw": 5658105,
+  "exact_duplicates_removed": 7386,
+  "outside_window_dropped": 240,
+  "conflicting_duplicate_rows": 16,
+  "soc_invalid_nulled": 86,
+  "temp_sentinel_nulled": 113,
+  "non_numeric_cells": 0,
+  "id_mismatch": 0,
+  "id_not_in_devices": 0,
+  "ts_unparseable": 0,
+  "fw2_vs_parquet_units_differing": {
+    "rows_unique": 0,
+    "sum_grid_voltage_v": 0,
+    "sum_grid_power_w": 0,
+    "sum_pv_power_w": 0,
+    "sum_load_power_w": 0,
+    "sum_battery_voltage_v": 0,
+    "sum_battery_current_a": 0,
+    "sum_battery_soc_pct": 0,
+    "sum_battery_soh_pct": 0,
+    "sum_battery_temp_c": 0,
+    "sum_cell_imbalance_mv": 0,
+    "sum_cycle_count": 0
+  },
+  "ts_min": "2025-05-01 00:00:00",
+  "ts_max": "2026-04-30 23:55:00",
+  "seconds": 20.6
+}

@@ -1,0 +1,41 @@
+﻿tier
+CALL THIS WEEK     18
+CALL THIS MONTH    13
+HEALTHY            13
+MONITOR            10
+            system_type                        model                     area  score             tier                                                              drivers
+device_id                                                                                                                                                                 
+SV-0044    solar_hybrid        Suryavolt Helios 1800  Electronic City Phase 1    145   CALL THIS WEEK  BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;RUNS_HOT;OVERLOAD;HIGH_OUTAGE_AREA
+SV-0054    solar_hybrid        Suryavolt Helios 2750               Whitefield    120   CALL THIS WEEK  BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;RUNS_HOT;OVERLOAD;HIGH_OUTAGE_AREA
+SV-0043    solar_hybrid        Suryavolt Helios 3750   Peenya Industrial Area    100   CALL THIS WEEK  SHUTS_OFF_IN_OUTAGE;OVERLOAD;BATTERY_WEAR;RUNS_HOT;HIGH_OUTAGE_AREA
+SV-0007    solar_hybrid        Suryavolt Helios 2750             Marathahalli     85   CALL THIS WEEK                   BATTERY_WEAR;OVERLOAD;RUNS_HOT;SHUTS_OFF_IN_OUTAGE
+SV-0036        home_ups          Suryavolt Aria 1100   Peenya Industrial Area     82   CALL THIS WEEK       OVERLOAD;RUNS_HOT;OLD_LEAD_ACID;HIGH_OUTAGE_AREA;HEAVY_CYCLING
+SV-0049        home_ups      Suryavolt Aria Pro 1100   Peenya Industrial Area     75   CALL THIS WEEK                OVERLOAD;OLD_LEAD_ACID;HIGH_OUTAGE_AREA;HEAVY_CYCLING
+SV-0019    solar_hybrid        Suryavolt Helios 3750               Whitefield     70   CALL THIS WEEK       BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;SOLAR_WASTED;HIGH_OUTAGE_AREA
+SV-0013    solar_hybrid        Suryavolt Helios 3750                 Kadugodi     65   CALL THIS WEEK                        BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;SOLAR_WASTED
+SV-0038    solar_hybrid        Suryavolt Helios 1800                  Kengeri     65   CALL THIS WEEK                            BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;RUNS_HOT
+SV-0021    solar_hybrid        Suryavolt Helios 3750  Electronic City Phase 1     65   CALL THIS WEEK  SOLAR_NOT_DELIVERING;SOLAR_WASTED;SETTINGS_UNKNOWN;HIGH_OUTAGE_AREA
+SV-0011        home_ups      Suryavolt Aria Pro 1000               Whitefield     60   CALL THIS WEEK                     OVERLOAD;RUNS_HOT;HEAVY_CYCLING;HIGH_OUTAGE_AREA
+SV-0018    solar_hybrid        Suryavolt Helios 3750                Yelahanka     55   CALL THIS WEEK                                    SOLAR_NOT_DELIVERING;SOLAR_WASTED
+SV-0014    solar_hybrid        Suryavolt Helios 3750              Indiranagar     55   CALL THIS WEEK                                                BATTERY_WEAR;RUNS_HOT
+SV-0002    solar_hybrid        Suryavolt Helios 3750              Koramangala     55   CALL THIS WEEK                                    SOLAR_NOT_DELIVERING;SOLAR_WASTED
+SV-0045        home_ups  Suryavolt Aria Connect 1650                Jayanagar     55   CALL THIS WEEK                                               OVERLOAD;OLD_LEAD_ACID
+SV-0030    solar_hybrid        Suryavolt Helios 3750              Koramangala     55   CALL THIS WEEK                                       OVERLOAD;BATTERY_WEAR;RUNS_HOT
+SV-0004    solar_hybrid        Suryavolt Helios 3750            Sarjapur Road     50   CALL THIS WEEK                                            BATTERY_WEAR;SOLAR_WASTED
+SV-0017    solar_hybrid        Suryavolt Helios 1800             Marathahalli     50   CALL THIS WEEK                            BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;RUNS_HOT
+SV-0025        home_ups  Suryavolt Aria Connect 1650               Whitefield     47  CALL THIS MONTH                              OVERLOAD;OLD_LEAD_ACID;HIGH_OUTAGE_AREA
+SV-0006        home_ups      Suryavolt Aria Max 1600   Peenya Industrial Area     45  CALL THIS MONTH                         OLD_LEAD_ACID;HIGH_OUTAGE_AREA;HEAVY_CYCLING
+SV-0041        home_ups      Suryavolt Aria Pro 1100               BTM Layout     42  CALL THIS MONTH                                               OVERLOAD;OLD_LEAD_ACID
+SV-0023    solar_hybrid        Suryavolt Helios 1800                 Kadugodi     40  CALL THIS MONTH                        SHUTS_OFF_IN_OUTAGE;OVERLOAD;SETTINGS_UNKNOWN
+SV-0046        home_ups          Suryavolt Aria 1100                 Kadugodi     35  CALL THIS MONTH                                               OLD_LEAD_ACID;OVERLOAD
+SV-0051        home_ups      Suryavolt Aria Pro 1100              Koramangala     30  CALL THIS MONTH                                                             OVERLOAD
+SV-0015        home_ups  Suryavolt Aria Connect 1650             Marathahalli     30  CALL THIS MONTH                                                    OVERLOAD;RUNS_HOT
+SV-0033        home_ups          Suryavolt Aria 1100  Electronic City Phase 1     30  CALL THIS MONTH                                       OLD_LEAD_ACID;HIGH_OUTAGE_AREA
+SV-0048        home_ups           Suryavolt Aria 800               BTM Layout     25  CALL THIS MONTH                                                        OLD_LEAD_ACID
+SV-0001        home_ups          Suryavolt Aria 1100            Sarjapur Road     25  CALL THIS MONTH                                                        OLD_LEAD_ACID
+SV-0029        home_ups          Suryavolt Aria 1100                  Kengeri     25  CALL THIS MONTH                                                        OLD_LEAD_ACID
+SV-0052        home_ups      Suryavolt Aria Pro 1100              Indiranagar     25  CALL THIS MONTH                                                        OLD_LEAD_ACID
+SV-0020        home_ups           Suryavolt Aria 800                  Kengeri     25  CALL THIS MONTH                                                        OLD_LEAD_ACID
+SV-0016    solar_hybrid        Suryavolt Helios 1150                Jayanagar     20          MONITOR                                        BATTERY_WEAR;SETTINGS_UNKNOWN
+SV-0026        home_ups      Suryavolt Aria Pro 1000  Electronic City Phase 1     17          MONITOR                                       OLD_LEAD_ACID;HIGH_OUTAGE_AREA
+SV-0032    solar_hybrid        Suryavolt Helios 1800                  Kengeri     15          MONITOR                                 SHUTS_OFF_IN_OUTAGE;SETTINGS_UNKNOWN

@@ -1,0 +1,108 @@
+﻿== cycle counter drops / SOH jumps (battery replacement candidates)
+      device_id       date  cycles  cyc_diff    soh  soh_diff  imb_mean
+1359    SV-0004 2026-01-24     1.0    -598.0  100.0      11.1  9.284722
+12522   SV-0035 2025-08-29     0.0    -278.0  100.0       4.4  8.302083
+13320   SV-0037 2025-11-05     0.0    -216.0  100.0       4.0  8.500000
+19508   SV-0054 2025-10-19     0.0    -243.0  100.0       6.8  9.068966
+
+== E04 rows by month for units with E04
+SV-0004 E04 rows first/last date: 2026-01-08 2026-01-23 | imb_mean before/after: 25.8 14.7 | soh first/last 93.8 97.8
+SV-0035 E04 rows first/last date: 2025-08-17 2025-08-28 | imb_mean before/after: 14.6 18.3 | soh first/last 97.0 97.5
+SV-0054 E04 rows first/last date: 2025-10-02 2025-10-18 | imb_mean before/after: 45.1 24.2 | soh first/last 95.6 95.9
+
+== cross-section: what drives SOH slope? (hybrids, excluding replaced units)
+                      soh_slope_pm  imb_slope_pm
+soh_slope_pm                  1.00         -0.94
+imb_slope_pm                 -0.94          1.00
+dod_mean                     -0.67          0.62
+cycles_pm                    -0.95          0.82
+temp_mean                    -0.30          0.42
+days_temp_over35_pct         -0.50          0.64
+temp_max                     -0.49          0.63
+days_soc_below20_pct         -0.66          0.62
+battery_age_months           -0.07          0.01
+e03_rows                     -0.17          0.23
+e01_rows                      0.04          0.00
+grid_chg_hours_day           -0.03         -0.02
+           soh_slope_pm  imb_slope_pm  dod_mean  cycles_pm  temp_mean  days_temp_over35_pct  e03_rows output_priority   charger_priority                  model
+device_id                                                                                                                                                      
+SV-0044           -0.64          3.41     71.31      20.38      29.22                 26.03       261     solar_first         solar_only  Suryavolt Helios 1800
+SV-0017           -0.60          2.34     81.55      23.23      28.03                 14.79        22     solar_first         solar_only  Suryavolt Helios 1800
+SV-0038           -0.59          2.34     81.33      22.70      27.94                 15.07       108     solar_first         solar_only  Suryavolt Helios 1800
+SV-0019           -0.55          2.11     84.51      23.14      26.85                  2.74       183     solar_first         solar_only  Suryavolt Helios 3750
+SV-0013           -0.55          2.07     83.48      22.89      27.14                  5.75        86     solar_first         solar_only  Suryavolt Helios 3750
+SV-0014           -0.52          1.94     71.11      19.76      29.32                 17.26         0     solar_first         solar_only  Suryavolt Helios 3750
+SV-0007           -0.45          2.19     54.73      15.58      28.67                 17.26        30     solar_first         solar_only  Suryavolt Helios 2750
+SV-0024           -0.41          1.59     72.48      20.49      26.52                  0.55         0     solar_first         solar_only  Suryavolt Helios 2750
+SV-0016           -0.40          1.65     22.39      21.88      26.46                  0.27         2             NaN                NaN  Suryavolt Helios 1150
+SV-0034           -0.35          1.55     14.73      16.62      27.07                  1.92         9     solar_first  solar_and_utility  Suryavolt Helios 1800
+SV-0053           -0.35          1.55     54.25      14.55      27.75                  3.29         0     solar_first         solar_only  Suryavolt Helios 3750
+SV-0028           -0.33          1.52     50.68      14.18      27.75                  3.01         0             NaN                NaN  Suryavolt Helios 3750
+SV-0032           -0.33          1.50      5.72      14.28      27.47                  2.19        75             NaN                NaN  Suryavolt Helios 1800
+SV-0008           -0.32          1.45     51.32      14.23      27.05                  1.64         0     solar_first         solar_only  Suryavolt Helios 3750
+SV-0030           -0.31          1.48     32.66       9.47      28.72                 17.81        13     solar_first         solar_only  Suryavolt Helios 3750
+SV-0012           -0.31          1.43     50.90      13.78      26.79                  1.10         0     solar_first         solar_only  Suryavolt Helios 8750
+SV-0043           -0.28          1.35     30.25       7.79      28.45                 16.16       645     solar_first         solar_only  Suryavolt Helios 3750
+SV-0023           -0.26          1.32     24.98       7.20      28.81                 11.51       137             NaN                NaN  Suryavolt Helios 1800
+SV-0002           -0.13          0.99      0.86       0.12      26.96                  1.39         0     solar_first         solar_only  Suryavolt Helios 3750
+SV-0021           -0.13          0.96      2.17       0.49      26.52                  0.27         0             NaN                NaN  Suryavolt Helios 3750
+SV-0018           -0.13          0.98      0.87       0.13      26.89                  1.64         0   utility_first  solar_and_utility  Suryavolt Helios 3750
+SV-0037            0.16          0.12     48.47     -12.57      27.58                  2.47         0     solar_first         solar_only  Suryavolt Helios 3750
+
+== DoD distribution: per-day depth of discharge (soc_max - soc_min) for hybrids, share of days >80% / >50%
+            med  p_gt50  p_gt80
+device_id                      
+SV-0002     0.0    0.00    0.00
+SV-0004    82.9    0.98    0.98
+SV-0007    62.3    0.59    0.40
+SV-0008    50.2    0.51    0.01
+SV-0012    53.9    0.58    0.08
+SV-0013    83.2    1.00    0.99
+SV-0014    80.9    0.84    0.71
+SV-0016    15.0    0.13    0.01
+SV-0017    83.3    0.96    0.94
+SV-0018     0.0    0.00    0.00
+SV-0019    83.0    1.00    0.99
+SV-0021     0.0    0.00    0.00
+SV-0023    17.0    0.17    0.01
+SV-0024    73.6    0.97    0.21
+SV-0028    49.9    0.49    0.01
+SV-0030    16.2    0.30    0.22
+SV-0032     3.5    0.00    0.00
+SV-0034     9.9    0.01    0.00
+SV-0035    48.0    0.42    0.01
+SV-0037    47.8    0.33    0.01
+SV-0038    83.5    0.95    0.93
+SV-0043    12.8    0.28    0.17
+SV-0044    83.4    0.79    0.70
+SV-0053    50.0    0.50    0.15
+SV-0054    59.6    0.57    0.36
+
+== lead-acid: daily soc range / temp / charging shape - are there any distinguishing signals (UPS)?
+           dod_med  dod_p90  soc_mean  soc_min_min  tmax_p95  imb
+device_id                                                        
+SV-0001        0.0      2.5     100.0         82.0      34.1  NaN
+SV-0005        0.0     23.8      99.4         11.5      34.1  NaN
+SV-0006       10.0     44.1      98.2         12.4      34.4  NaN
+SV-0009        8.0     47.5      98.2         10.4      35.9  NaN
+SV-0011        3.3     37.9      98.7         12.8      37.5  NaN
+SV-0015        0.0      4.0      99.9         86.7      36.4  NaN
+SV-0020        0.0     26.9      99.4         12.5      33.2  NaN
+SV-0022        0.0     16.3      99.6         12.6      33.4  NaN
+SV-0025        2.4     15.9      99.5         20.4      35.9  NaN
+SV-0026        0.0     12.2      99.7         58.8      33.9  NaN
+SV-0027        0.0      3.3      99.9         85.2      34.7  NaN
+SV-0029        0.0      7.0      99.9         67.0      33.3  NaN
+SV-0031        0.0      0.6     100.0         96.3      32.9  NaN
+SV-0033        0.4     33.5      98.9         11.3      35.2  NaN
+SV-0036       13.3     58.7      97.8          9.0      38.1  NaN
+SV-0039        0.0      6.4      99.9         69.8      33.5  NaN
+SV-0041        0.0      6.3      99.9         66.0      35.6  NaN
+SV-0045        0.0      2.4     100.0         91.8      35.6  NaN
+SV-0046        0.0     12.2      99.7         39.0      34.3  NaN
+SV-0047        0.0      0.0     100.0         96.7      32.9  NaN
+SV-0048        0.0      6.6      99.9         65.8      33.9  NaN
+SV-0049        7.9     36.9      98.7         14.0      35.5  NaN
+SV-0050        2.9     14.9      99.5         64.7      32.9  NaN
+SV-0051        0.0      6.3      99.9         66.4      35.9  NaN
+SV-0052        0.0      0.0     100.0         86.8      33.4  NaN

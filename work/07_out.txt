@@ -1,0 +1,166 @@
+﻿== HYBRIDS: settings, solar, battery
+                           model                     area output_priority   charger_priority  battery_age_months  nominal_kwh  pv_capacity_wp  pv_yield_kwh_per_kwp_day  pv_cover_pct  load_kwh_day  grid_import_kwh_day  grid_export_kwh_day  first_full_hour_med  days_full_before11_pct  full_day_import_pct  grid_chg_hours_day
+device_id                                                                                                                                                                                                                                                                                                                          
+SV-0002    Suryavolt Helios 3750              Koramangala     solar_first         solar_only                19.9          4.8            3000                      0.01          0.28         15.92                16.84                  0.0                  6.0                  100.00                99.73                0.01
+SV-0004    Suryavolt Helios 3750            Sarjapur Road     solar_first         solar_only                23.4          2.4            4000                      1.83         54.23         13.53                 6.93                  0.0                 10.0                   83.29                 0.01                0.00
+SV-0007    Suryavolt Helios 2750             Marathahalli     solar_first         solar_only                24.8          2.4            1500                      3.79         37.78         15.04                10.01                  0.0                 13.0                    0.00                 0.04                0.02
+SV-0008    Suryavolt Helios 3750  Electronic City Phase 1     solar_first         solar_only                22.0          9.6            3000                      2.51        114.05          6.60                 0.48                  0.0                 12.0                    5.21                 0.01                0.00
+SV-0012    Suryavolt Helios 8750   Peenya Industrial Area     solar_first         solar_only                18.9         14.4            5000                      3.63         95.48         19.00                 2.35                  0.0                 13.0                    0.00                 0.02                0.00
+SV-0013    Suryavolt Helios 3750                 Kadugodi     solar_first         solar_only                25.2          2.4            4000                      1.84         54.77         13.45                 6.82                  0.0                  9.0                   89.59                 0.02                0.02
+SV-0014    Suryavolt Helios 3750              Indiranagar     solar_first         solar_only                16.9          4.8            2500                      3.32         53.64         15.46                 8.08                  0.0                 12.0                    0.00                 0.00                0.00
+SV-0016    Suryavolt Helios 1150                Jayanagar             NaN                NaN                30.4          1.2             400                      4.11         34.15          4.81                 3.90                  0.0                 15.0                    0.00                 0.00                2.46
+SV-0017    Suryavolt Helios 1800             Marathahalli     solar_first         solar_only                22.6          1.2            1500                      2.55         51.77          7.38                 4.19                  0.0                 10.0                   53.15                 0.00                0.02
+SV-0018    Suryavolt Helios 3750                Yelahanka   utility_first  solar_and_utility                21.8          4.8            3000                      0.02          0.52          9.08                10.00                  0.0                  6.0                  100.00                99.04                0.01
+SV-0019    Suryavolt Helios 3750               Whitefield     solar_first         solar_only                25.0          2.4            4000                      1.73         55.77         12.40                 6.23                  0.0                  9.0                   87.12                 0.01                0.04
+SV-0021    Suryavolt Helios 3750  Electronic City Phase 1             NaN                NaN                28.9          4.8            3000                      0.04          0.93         13.52                14.36                  0.0                  6.0                  100.00                98.08                0.04
+SV-0023    Suryavolt Helios 1800                 Kadugodi             NaN                NaN                41.2          2.4            1000                      4.07         31.86         12.78                 9.27                  0.0                 14.0                    0.00                 1.11                0.02
+SV-0024    Suryavolt Helios 2750                Jayanagar     solar_first         solar_only                24.6          4.8            2000                      2.66        115.15          4.63                 0.56                  0.0                 12.0                    2.74                 0.01                0.00
+SV-0028    Suryavolt Helios 3750               Whitefield             NaN                NaN                18.4          9.6            3000                      2.50        113.76          6.59                 0.50                  0.0                 12.0                    3.84                 0.01                0.00
+SV-0030    Suryavolt Helios 3750              Koramangala     solar_first         solar_only                19.7          4.8            2500                      4.06         38.28         26.48                17.07                  0.0                 15.0                    0.00                41.64                0.01
+SV-0032    Suryavolt Helios 1800                  Kengeri             NaN                NaN                35.0          2.4             500                      3.95         24.26          8.15                 6.97                  0.0                  NaN                    0.00                  NaN                2.07
+SV-0034    Suryavolt Helios 1800               BTM Layout     solar_first  solar_and_utility                19.7          2.4             600                      4.22         33.60          7.53                 5.83                  0.0                  NaN                    0.00                  NaN                1.97
+SV-0035    Suryavolt Helios 3750               BTM Layout   utility_first  solar_and_utility                21.2          9.6            3000                      2.45        113.05          6.50                 0.54                  0.0                 11.0                    6.30                 0.01                0.00
+SV-0037    Suryavolt Helios 3750            Sarjapur Road     solar_first         solar_only                15.4          9.6            3000                      2.47        113.87          6.52                 0.50                  0.0                 11.0                   11.51                 0.00                0.00
+SV-0038    Suryavolt Helios 1800                  Kengeri     solar_first         solar_only                24.6          1.2            1500                      2.55         51.56          7.43                 4.22                  0.0                 10.0                   58.36                 0.00                0.02
+SV-0043    Suryavolt Helios 3750   Peenya Industrial Area     solar_first         solar_only                22.6          4.8            2000                      4.11         31.83         25.85                18.31                  0.0                 15.0                    0.00                22.08                0.04
+SV-0044    Suryavolt Helios 1800  Electronic City Phase 1     solar_first         solar_only                18.9          1.2            1500                      3.47         37.56         13.85                 9.23                  0.0                 11.0                   20.27                 1.55                0.08
+SV-0053    Suryavolt Helios 3750                Yelahanka     solar_first         solar_only                18.2          9.6            3000                      2.59        103.18          7.53                 1.16                  0.0                 12.0                   10.68                 0.01                0.00
+SV-0054    Suryavolt Helios 2750               Whitefield     solar_first         solar_only                27.1          2.4            1500                      3.79         38.16         14.89                 9.85                  0.0                 13.0                    0.00                 0.00                0.07
+
+== HYBRIDS: battery health
+           battery_age_months  soh_first  soh_last  soh_slope_pm  imb_mean  imb_max  imb_slope_pm  temp_mean  temp_max  days_temp_over35_pct  days_temp_over40_pct  dod_mean  days_soc_below20_pct  cycles_pm  e01_rows  e03_rows  e04_rows  e05_rows  outage_events  outage_hours
+device_id                                                                                                                                                                                                                                                                         
+SV-0002                  19.9       96.8      95.1         -0.13     23.82     43.0          0.99      26.96     36.10                  1.39                  0.00      0.86                  0.00       0.12         3         0         0        76             77         17.25
+SV-0004                  23.4       93.8      97.8          0.52     32.83    201.0         -0.13      27.07     37.10                  4.38                  0.00     81.53                100.00     -35.07         4         6      3925         2             55         13.17
+SV-0007                  24.8       95.9      89.7         -0.45     46.67     91.0          2.19      28.67     40.30                 17.26                  0.27     54.73                 99.73      15.58       743        30         0        59             75         20.25
+SV-0008                  22.0       96.5      92.3         -0.32     20.44     41.0          1.45      27.05     36.10                  1.64                  0.00     51.32                  1.64      14.23         5         0         0       132            155         81.92
+SV-0012                  18.9       97.2      93.1         -0.31     18.72     40.0          1.43      26.79     35.80                  1.10                  0.00     50.90                 47.11      13.78         4         0         0       183            260        170.50
+SV-0013                  25.2       94.6      87.5         -0.55     37.63     71.0          2.07      27.14     37.30                  5.75                  0.00     83.48                100.00      22.89         5        86         0        47             83         54.42
+SV-0014                  16.9       95.0      88.2         -0.52     44.20     70.0          1.94      29.32     39.40                 17.26                  0.00     71.11                100.00      19.76       146         0         0        22             19          3.08
+SV-0016                  30.4       96.6      91.3         -0.40     25.10     50.0          1.65      26.46     35.28                  0.27                  0.00     22.39                100.00      21.88         2         2         0        36             43          8.67
+SV-0017                  22.6       97.2      89.4         -0.60     39.90     79.0          2.34      28.03     39.60                 14.79                  0.00     81.55                100.00      23.23         3        22         0        66             75         22.17
+SV-0018                  21.8       97.0      95.3         -0.13     21.86     40.0          0.98      26.89     36.00                  1.64                  0.00      0.87                  0.00       0.13         6         0         0        94             63         38.58
+SV-0019                  25.0       94.6      87.3         -0.55     33.36     74.0          2.11      26.85     36.50                  2.74                  0.00     84.51                100.00      23.14         4       183         0       159            217        121.08
+SV-0021                  28.9       97.2      95.5         -0.13     22.52     41.0          0.96      26.52     35.70                  0.27                  0.00      2.17                  0.00       0.49         4         0         0       131            155         83.25
+SV-0023                  41.2       96.5      93.1         -0.26     45.98     75.0          1.32      28.81     37.78                 11.51                  0.00     24.98                100.00       7.20      1176       137         0        41             76         48.33
+SV-0024                  24.6       97.2      91.8         -0.41     25.67     49.0          1.59      26.52     35.40                  0.55                  0.00     72.48                 25.21      20.49         3         0         0        37             41          8.17
+SV-0028                  18.4       97.6      93.2         -0.33     20.19     44.0          1.52      27.75     36.80                  3.01                  0.00     50.68                  2.47      14.18         4         0         0       168            218        124.67
+SV-0030                  19.7       96.5      91.6         -0.31     50.86     79.0          1.48      28.72     39.00                 17.81                  0.00     32.66                100.00       9.47      6403        13         0        75             68         17.75
+SV-0032                  35.0       97.2      92.9         -0.33     22.61     52.0          1.50      27.47     36.50                  2.19                  0.00      5.72                100.00      14.28         3        75         0       121             64         41.42
+SV-0034                  19.7       96.6      92.0         -0.35     28.20     57.0          1.55      27.07     35.90                  1.92                  0.00     14.73                100.00      16.62         2         9         0        49             79         24.33
+SV-0035                  21.2       97.0      97.5          0.18     19.48    174.0         -0.75      26.39     35.30                  0.27                  0.00     48.64                  1.92     -16.49         3         0      2936        52             82         24.08
+SV-0037                  15.4       98.3      98.0          0.16     13.79     33.0          0.12      27.58     36.70                  2.47                  0.00     48.47                  1.64     -12.57         2         0         0        10             56         12.25
+SV-0038                  24.6       95.2      87.5         -0.59     35.89     74.0          2.34      27.94     38.80                 15.07                  0.00     81.33                100.00      22.70         3       108         0        96             64         42.25
+SV-0043                  22.6       95.2      90.8         -0.28     49.66     79.0          1.35      28.45     39.20                 16.16                  0.00     30.25                 99.73       7.79      6472       645         0       168            254        176.33
+SV-0044                  18.9       94.4      85.9         -0.64     56.69    116.0          3.41      29.22     41.00                 26.03                  1.37     71.31                100.00      20.38      1539       261         0        50            157         83.92
+SV-0053                  18.2       97.0      92.2         -0.35     22.68     47.0          1.55      27.75     36.80                  3.29                  0.00     54.25                 16.44      14.55        85         0         0        95             62         36.92
+SV-0054                  27.1       95.6      95.9          0.37     36.92    218.0         -3.59      29.33     40.90                 21.15                  0.82     53.17                100.00     -14.21       689       409      4398       128            218        124.67
+
+== GRID-TIE
+                            model         area  pv_capacity_wp  pv_yield_kwh_per_kwp_day  pv_kwh_day  grid_import_kwh_day  grid_export_kwh_day  outage_events  outage_hours
+device_id                                                                                                                                                                  
+SV-0003    Suryavolt Helios GT 3K    Jayanagar            3000                      4.22       12.66                  0.0                12.66             43          8.25
+SV-0010    Suryavolt Helios GT 3K  Indiranagar            3000                      4.03       12.09                  0.0                12.09             15          2.25
+SV-0040    Suryavolt Helios GT 5K  Koramangala            5000                      4.25       21.23                  0.0                21.23             72         17.58
+SV-0042    Suryavolt Helios GT 5K   Whitefield            4000                      3.89       15.57                  0.0                15.57            213        123.08
+
+== UPS lead-acid: temp / cycles / soc
+                                 model  battery_age_months  battery_capacity_ah  nominal_kwh  temp_mean  temp_max  days_temp_over40_pct  cycles_first  cycles_last  cycles_pm  load_kwh_day  load_max_w  rated_w
+device_id                                                                                                                                                                                                       
+SV-0001            Suryavolt Aria 1100                39.3                150.0          1.8      27.22     36.22                  0.00         144.0        146.0       0.16          3.76       622.0      760
+SV-0005        Suryavolt Aria Pro 1100                28.1                100.0          1.2      26.75     39.00                  0.00         141.0        159.0       1.10          7.70       782.0      880
+SV-0006        Suryavolt Aria Max 1600                38.3                100.0          2.4      27.16     36.39                  0.00         122.0        176.0       3.95          9.92       990.0     1120
+SV-0009        Suryavolt Aria Pro 1100                20.4                100.0          1.2      27.70     39.60                  0.00          98.0        154.0       4.14          7.58       777.0      880
+SV-0011        Suryavolt Aria Pro 1000                20.3                100.0          1.2      29.67     40.10                  0.27         244.0        287.0       3.12          7.68      1772.0      800
+SV-0015    Suryavolt Aria Connect 1650                23.0                150.0          3.6      29.47     38.60                  0.00          82.0         86.0       0.27          8.98      2121.0     1040
+SV-0020             Suryavolt Aria 800                37.5                100.0          1.2      26.15     36.11                  0.00         120.0        138.0       1.41          6.57       544.0      620
+SV-0022        Suryavolt Aria Max 1600                34.6                100.0          2.4      26.31     36.11                  0.00          68.0         82.0       0.92          9.42      1000.0     1120
+SV-0025    Suryavolt Aria Connect 1650                35.2                150.0          3.6      28.82     37.80                  0.00          86.0        106.0       1.44          9.11      2354.0     1040
+SV-0026        Suryavolt Aria Pro 1000                32.9                150.0          1.8      26.93     36.00                  0.00          71.0         85.0       1.13          3.76       647.0      800
+SV-0027        Suryavolt Aria Pro 2250                17.7                150.0          3.6      27.69     36.70                  0.00          66.0         69.0       0.22          6.05      2221.0     1800
+SV-0029            Suryavolt Aria 1100                36.1                150.0          1.8      26.38     35.39                  0.00          97.0        103.0       0.46          3.12       576.0      760
+SV-0031    Suryavolt Aria Connect 3750                16.4                150.0          7.2      25.91     34.90                  0.00         193.0        193.0      -0.00          3.17      3742.0     3000
+SV-0033            Suryavolt Aria 1100                39.2                100.0          1.2      27.71     37.78                  0.00         156.0        192.0       2.85          7.09       678.0      760
+SV-0036            Suryavolt Aria 1100                35.6                100.0          1.2      29.73     41.50                  1.10         161.0        223.0       4.58          7.25      2360.0      760
+SV-0039        Suryavolt Aria Pro 1000                33.6                150.0          1.8      26.49     35.60                  0.00         159.0        164.0       0.32          2.96       617.0      800
+SV-0041        Suryavolt Aria Pro 1100                35.5                150.0          1.8      28.61     37.60                  0.00          67.0         73.0       0.41          6.27      1564.0      880
+SV-0045    Suryavolt Aria Connect 1650                38.9                150.0          3.6      28.65     37.70                  0.00         102.0        104.0       0.12          8.92      2036.0     1040
+SV-0046            Suryavolt Aria 1100                39.5                150.0          1.8      27.30     36.28                  0.00         130.0        140.0       0.65          4.77      1291.0      760
+SV-0047    Suryavolt Aria Connect 3750                26.6                150.0          7.2      25.99     35.10                  0.00         227.0        227.0       0.00          3.85      3671.0     3000
+SV-0048             Suryavolt Aria 800                39.4                100.0          1.2      26.96     36.00                  0.00         179.0        184.0       0.38          3.08       536.0      620
+SV-0049        Suryavolt Aria Pro 1100                39.7                150.0          1.8      28.44     37.50                  0.00         265.0        310.0       3.30          6.95      2269.0      880
+SV-0050        Suryavolt Aria Pro 2250                25.8                150.0          3.6      25.97     35.00                  0.00         173.0        192.0       1.40          5.35      2171.0     1800
+SV-0051        Suryavolt Aria Pro 1100                21.3                150.0          1.8      28.96     38.10                  0.00         276.0        282.0       0.41          6.24      1536.0      880
+SV-0052        Suryavolt Aria Pro 1100                36.1                150.0          1.8      26.50     35.60                  0.00         103.0        104.0       0.01          3.77       720.0      880
+SV-0011 rated 800.0 {'rows_gt_rated': 5371, 'gt110': 3430, 'e01': 0, 'p99': 1006.0, 'max': 1772.0, 'mode_status': 'idle'}
+SV-0036 rated 760.0 {'rows_gt_rated': 4873, 'gt110': 3176, 'e01': 0, 'p99': 952.0, 'max': 2360.0, 'mode_status': 'idle'}
+SV-0049 rated 880.0 {'rows_gt_rated': 2694, 'gt110': 1082, 'e01': 0, 'p99': 971.0, 'max': 2269.0, 'mode_status': 'idle'}
+SV-0025 rated 1040.0 {'rows_gt_rated': 3305, 'gt110': 2106, 'e01': 3355, 'p99': 1268.0, 'max': 2354.0, 'mode_status': 'idle'}
+SV-0015 rated 1040.0 {'rows_gt_rated': 3088, 'gt110': 1936, 'e01': 3111, 'p99': 1259.0, 'max': 2121.0, 'mode_status': 'idle'}
+SV-0045 rated 1040.0 {'rows_gt_rated': 3494, 'gt110': 1549, 'e01': 3519, 'p99': 1179.0, 'max': 2036.0, 'mode_status': 'idle'}
+
+E01 rows: 27315  load/rated ratio describe:
+ count    27315.00
+mean         1.17
+std          0.18
+min          0.00
+25%          1.06
+50%          1.15
+75%          1.27
+max          2.41
+              n  med_ratio  hour_mode                        model   system_type
+device_id                                                                       
+SV-0002       3   1.192667         17        Suryavolt Helios 3750  solar_hybrid
+SV-0004       4   1.193000         13        Suryavolt Helios 3750  solar_hybrid
+SV-0007     743   1.063636         22        Suryavolt Helios 2750  solar_hybrid
+SV-0008       5   1.137333          9        Suryavolt Helios 3750  solar_hybrid
+SV-0012       4   1.169571          7        Suryavolt Helios 8750  solar_hybrid
+SV-0013       5   1.134333         11        Suryavolt Helios 3750  solar_hybrid
+SV-0014     146   1.040167         21        Suryavolt Helios 3750  solar_hybrid
+SV-0015    3111   1.141346         20  Suryavolt Aria Connect 1650      home_ups
+SV-0016       2   1.196739         12        Suryavolt Helios 1150  solar_hybrid
+SV-0017       3   1.186806          7        Suryavolt Helios 1800  solar_hybrid
+SV-0018       6   1.150000          8        Suryavolt Helios 3750  solar_hybrid
+SV-0019       4   1.154333         15        Suryavolt Helios 3750  solar_hybrid
+SV-0021       4   1.149333         17        Suryavolt Helios 3750  solar_hybrid
+SV-0023    1176   1.154861         21        Suryavolt Helios 1800  solar_hybrid
+SV-0024       3   1.170455         13        Suryavolt Helios 2750  solar_hybrid
+SV-0025    3355   1.145192         20  Suryavolt Aria Connect 1650      home_ups
+SV-0027       6   1.145833          7      Suryavolt Aria Pro 2250      home_ups
+SV-0028       4   1.102833         14        Suryavolt Helios 3750  solar_hybrid
+SV-0030    6403   1.201333         14        Suryavolt Helios 3750  solar_hybrid
+SV-0031       5   1.145000          7  Suryavolt Aria Connect 3750      home_ups
+SV-0032       3   1.206250          7        Suryavolt Helios 1800  solar_hybrid
+SV-0034       2   1.152083         13        Suryavolt Helios 1800  solar_hybrid
+SV-0035       3   1.149000         12        Suryavolt Helios 3750  solar_hybrid
+SV-0037       2   1.193500          7        Suryavolt Helios 3750  solar_hybrid
+SV-0038       3   1.149306         11        Suryavolt Helios 1800  solar_hybrid
+SV-0043    6472   1.193333         16        Suryavolt Helios 3750  solar_hybrid
+SV-0044    1539   1.122917         21        Suryavolt Helios 1800  solar_hybrid
+SV-0045    3519   1.085577         22  Suryavolt Aria Connect 1650      home_ups
+SV-0047       4   1.151333         16  Suryavolt Aria Connect 3750      home_ups
+SV-0050       2   1.129444         10      Suryavolt Aria Pro 2250      home_ups
+SV-0053      85   1.041000         22        Suryavolt Helios 3750  solar_hybrid
+SV-0054     689   1.063182         21        Suryavolt Helios 2750  solar_hybrid
+hour-of-day of E01:
+ timestamp
+0      715
+1      681
+6      243
+7      368
+8      159
+9      156
+10     259
+11     811
+12     898
+13    2625
+14    2634
+15    2646
+16    2674
+17    1743
+18     212
+19     984
+20    2123
+21    2760
+22    2874
+23    1750

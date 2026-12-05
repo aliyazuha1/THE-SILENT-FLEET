@@ -1,0 +1,69 @@
+﻿== global min / max per column, by gateway generation (old units converted to new convention)
+NEW fw2
+                       min      max      nulls       rows
+grid_voltage_v        0.00   245.10        0.0  4401170.0
+grid_power_w      -4479.00  8038.00        0.0  4401170.0
+pv_power_w            0.00  4479.00  1677085.0  4401170.0
+load_power_w          0.00  8339.00   419115.0  4401170.0
+battery_voltage_v    10.77    56.92   419115.0  4401170.0
+battery_current_a   -69.71   107.30   419115.0  4401170.0
+battery_soc_pct       0.00   255.00   419115.0  4401170.0
+battery_soh_pct      85.90   100.00  2096200.0  4401170.0
+battery_temp_c      -40.00    41.00   419115.0  4401170.0
+cell_imbalance_mv     3.00   218.00  2096200.0  4401170.0
+cycle_count           0.00   631.00   419115.0  4401170.0
+OLD fw1
+                     min      max     nulls       rows
+grid_voltage_v      0.00   242.70       0.0  1256935.0
+grid_power_w        0.00  3258.00       0.0  1256935.0
+pv_power_w          0.00   862.00  942398.0  1256935.0
+load_power_w        0.00  3218.00       0.0  1256935.0
+battery_voltage_v  10.72    27.95       0.0  1256935.0
+battery_current_a -31.92    77.98       0.0  1256935.0
+battery_soc_pct     4.20   255.00       0.0  1256935.0
+battery_soh_pct    91.30    97.20  942398.0  1256935.0
+battery_temp_c    -40.00    41.50       0.0  1256935.0
+cell_imbalance_mv   7.00    75.00  942398.0  1256935.0
+cycle_count        68.00   557.00       0.0  1256935.0
+
+== all-null columns per file (unit does not report that quantity)
+25 units lack ['pv_power_w', 'battery_soh_pct', 'cell_imbalance_mv']
+    e.g. ['SV-0001', 'SV-0005', 'SV-0006', 'SV-0009', 'SV-0011', 'SV-0015']  types: {'home_ups': 25}  chem: {'lead_acid': 25}
+25 units lack []
+    e.g. ['SV-0002', 'SV-0004', 'SV-0007', 'SV-0008', 'SV-0012', 'SV-0013']  types: {'solar_hybrid': 25}  chem: {'lfp': 25}
+ 4 units lack ['load_power_w', 'battery_voltage_v', 'battery_current_a', 'battery_soc_pct', 'battery_soh_pct', 'battery_temp_c', 'cell_imbalance_mv', 'cycle_count']
+    e.g. ['SV-0003', 'SV-0010', 'SV-0040', 'SV-0042']  types: {'grid_tie_solar': 4}  chem: {'none': 4}
+
+== partial nulls (0 < nulls < rows) in new-format files
+Empty DataFrame
+Columns: [units, tot, max_pct]
+Index: []
+
+== parquet column-wise checks
+python.exe : Traceback (most recent call last):
+At line:1 char:1
++ & 'C:\Users\Aliya\anaconda3\python.exe' .\work\inspect_3_values.py 2> ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteExcep 
+   tion
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\Aliya\OneDrive\Desktop\SILENT_FLEET_HACKATHON\work\inspect_3_values.py", line 42, in 
+<module>
+    ids = pq.read_table(pqf, columns=["device_id"]).to_pandas().device_id
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aliya\anaconda3\Lib\site-packages\pyarrow\parquet\core.py", line 1843, in read_table
+    return dataset.read(columns=columns, use_threads=use_threads,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        use_pandas_metadata=use_pandas_metadata)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aliya\anaconda3\Lib\site-packages\pyarrow\parquet\core.py", line 1485, in read
+    table = self._dataset.to_table(
+        columns=columns, filter=self._filter_expression,
+        use_threads=use_threads
+    )
+  File "pyarrow\\_dataset.pyx", line 574, in pyarrow._dataset.Dataset.to_table
+  File "pyarrow\\_dataset.pyx", line 3865, in pyarrow._dataset.Scanner.to_table
+  File "pyarrow\\error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
+  File "pyarrow\\error.pxi", line 92, in pyarrow.lib.check_status
+OSError: Repetition level histogram size mismatch

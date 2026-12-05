@@ -1,0 +1,87 @@
+﻿SV-0001 fw1 raw=104850 clean=104695 dupx=155 conf=0
+SV-0002 fw2 raw=103784 clean=103455 dupx=329 conf=0
+SV-0003 fw2 raw=104696 clean=104696 dupx=0 conf=0
+SV-0004 fw2 raw=104795 clean=104709 dupx=86 conf=0
+SV-0005 fw2 raw=105029 clean=104696 dupx=333 conf=0
+SV-0006 fw1 raw=104833 clean=104687 dupx=146 conf=0
+SV-0007 fw2 raw=105005 clean=104684 dupx=321 conf=0
+SV-0008 fw2 raw=104739 clean=104647 dupx=92 conf=0
+SV-0009 fw2 raw=104739 clean=104739 dupx=0 conf=0
+SV-0010 fw2 raw=104814 clean=104731 dupx=83 conf=0
+SV-0011 fw2 raw=104769 clean=104669 dupx=100 conf=0
+SV-0012 fw2 raw=104396 clean=104086 dupx=310 conf=0
+SV-0013 fw2 raw=104981 clean=104701 dupx=280 conf=0
+SV-0014 fw2 raw=104778 clean=104694 dupx=84 conf=0
+SV-0015 fw2 raw=104706 clean=104698 dupx=0 conf=16
+SV-0016 fw1 raw=104804 clean=104725 dupx=79 conf=0
+SV-0017 fw2 raw=104762 clean=104673 dupx=89 conf=0
+SV-0018 fw2 raw=104701 clean=104701 dupx=0 conf=0
+SV-0019 fw2 raw=104780 clean=104696 dupx=84 conf=0
+SV-0020 fw1 raw=104998 clean=104683 dupx=315 conf=0
+SV-0021 fw2 raw=104889 clean=104726 dupx=163 conf=0
+SV-0022 fw1 raw=104823 clean=104727 dupx=96 conf=0
+SV-0023 fw1 raw=104695 clean=104695 dupx=0 conf=0
+SV-0024 fw2 raw=104839 clean=104677 dupx=162 conf=0
+SV-0025 fw2 raw=104817 clean=104650 dupx=167 conf=0
+SV-0026 fw2 raw=104660 clean=104660 dupx=0 conf=0
+SV-0027 fw2 raw=105056 clean=104706 dupx=350 conf=0
+SV-0028 fw2 raw=104847 clean=104706 dupx=141 conf=0
+SV-0029 fw1 raw=103678 clean=103678 dupx=0 conf=0
+SV-0030 fw2 raw=104828 clean=104689 dupx=139 conf=0
+SV-0031 fw2 raw=104847 clean=104703 dupx=144 conf=0
+SV-0032 fw1 raw=105038 clean=104715 dupx=323 conf=0
+SV-0033 fw1 raw=104765 clean=104684 dupx=81 conf=0
+SV-0034 fw2 raw=104880 clean=104716 dupx=164 conf=0
+SV-0035 fw2 raw=104780 clean=104695 dupx=85 conf=0
+SV-0036 fw1 raw=104718 clean=104718 dupx=0 conf=0
+SV-0037 fw2 raw=104783 clean=104686 dupx=97 conf=0
+SV-0038 fw2 raw=104697 clean=104697 dupx=0 conf=0
+SV-0039 fw2 raw=104879 clean=104715 dupx=164 conf=0
+SV-0040 fw2 raw=104721 clean=104721 dupx=0 conf=0
+SV-0041 fw2 raw=104808 clean=104713 dupx=95 conf=0
+SV-0042 fw2 raw=104884 clean=104718 dupx=166 conf=0
+SV-0043 fw2 raw=105038 clean=104704 dupx=334 conf=0
+SV-0044 fw2 raw=104853 clean=104678 dupx=175 conf=0
+SV-0045 fw2 raw=104758 clean=104679 dupx=79 conf=0
+SV-0046 fw1 raw=104759 clean=104690 dupx=69 conf=0
+SV-0047 fw2 raw=104729 clean=104634 dupx=95 conf=0
+SV-0048 fw1 raw=104974 clean=104656 dupx=318 conf=0
+SV-0049 fw2 raw=104893 clean=104718 dupx=175 conf=0
+SV-0050 fw2 raw=104678 clean=104678 dupx=0 conf=0
+SV-0051 fw2 raw=104857 clean=104702 dupx=155 conf=0
+SV-0052 fw2 raw=104860 clean=104697 dupx=163 conf=0
+SV-0053 fw2 raw=104994 clean=104679 dupx=315 conf=0
+SV-0054 fw2 raw=104821 clean=104496 dupx=85 conf=0
+
+fw2 CSV vs parquet | same device set: True | units differing: {'rows_unique': 0, 'sum_grid_voltage_v': 0, 'sum_grid_power_w': 0, 'sum_pv_power_w': 0, 'sum_load_power_w': 0, 'sum_battery_voltage_v': 0, 'sum_battery_current_a': 0, 'sum_battery_soc_pct': 0, 'sum_battery_soh_pct': 0, 'sum_battery_temp_c': 0, 'sum_cell_imbalance_mv': 0, 'sum_cycle_count': 0}
+{
+  "units": 54,
+  "rows_clean": 5650471,
+  "rows_raw": 5658105,
+  "exact_duplicates_removed": 7386,
+  "outside_window_dropped": 240,
+  "conflicting_duplicate_rows": 16,
+  "soc_invalid_nulled": 86,
+  "temp_sentinel_nulled": 113,
+  "non_numeric_cells": 0,
+  "id_mismatch": 0,
+  "id_not_in_devices": 0,
+  "ts_unparseable": 0,
+  "fw2_vs_parquet_units_differing": {
+    "rows_unique": 0,
+    "sum_grid_voltage_v": 0,
+    "sum_grid_power_w": 0,
+    "sum_pv_power_w": 0,
+    "sum_load_power_w": 0,
+    "sum_battery_voltage_v": 0,
+    "sum_battery_current_a": 0,
+    "sum_battery_soc_pct": 0,
+    "sum_battery_soh_pct": 0,
+    "sum_battery_temp_c": 0,
+    "sum_cell_imbalance_mv": 0,
+    "sum_cycle_count": 0
+  },
+  "ts_min": "2025-05-01 00:00:00",
+  "ts_max": "2026-04-30 23:55:00",
+  "seconds": 20.6
+}

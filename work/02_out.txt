@@ -1,0 +1,152 @@
+﻿== rows per voltage band per unit
+           a_zero  b_0-10  c_10-100  e_150-180  f_180-200  g_200+     system_type                     area gateway_fw
+device_id                                                                                                            
+SV-0001        10      65        99         10          0  104511        home_ups            Sarjapur Road      1.4.2
+SV-0002         7      91       118         66         11  103162    solar_hybrid              Koramangala      2.3.1
+SV-0003       108       0         0         27         10  104551  grid_tie_solar                Jayanagar      2.2.0
+SV-0004        14      65       101          9          0  104520    solar_hybrid            Sarjapur Road      2.3.1
+SV-0005        10     180       255         81         14  104156        home_ups                Yelahanka      2.3.1
+SV-0006        13     904      1329        165         20  102256        home_ups   Peenya Industrial Area      1.4.2
+SV-0007       255       0         0         71          1  104357    solar_hybrid             Marathahalli      2.3.1
+SV-0008       990       0         0        127          5  103525    solar_hybrid  Electronic City Phase 1      2.3.1
+SV-0009      1554       0         0        146         24  103015        home_ups               Whitefield      2.3.1
+SV-0010        31       0         0         22          0  104678  grid_tie_solar              Indiranagar      2.3.1
+SV-0011      1336       0         0        153         18  103162        home_ups               Whitefield      2.3.1
+SV-0012      2056       0         0        162         22  101846    solar_hybrid   Peenya Industrial Area      2.3.1
+SV-0013       656       0         0         52          2  103991    solar_hybrid                 Kadugodi      2.2.0
+SV-0014        10      21        19         22          0  104622    solar_hybrid              Indiranagar      2.3.1
+SV-0015       262       0         0         71          1  104364        home_ups             Marathahalli      2.3.1
+SV-0016         5      41        71         25         12  104571    solar_hybrid                Jayanagar      1.4.2
+SV-0017         7     107       166         72          0  104321    solar_hybrid             Marathahalli      2.3.1
+SV-0018       469       0         0         77         17  104138    solar_hybrid                Yelahanka      2.2.0
+SV-0019      1469       0         0        149         22  103056    solar_hybrid               Whitefield      2.3.1
+SV-0020         7     197       283        125         14  104057        home_ups                  Kengeri      1.3.8
+SV-0021         7     406       594        127          4  103588    solar_hybrid  Electronic City Phase 1      2.3.1
+SV-0022        11     239       371         52          3  104051        home_ups                 Kadugodi      1.4.2
+SV-0023         8     218       363         53          2  104051    solar_hybrid                 Kadugodi      1.3.8
+SV-0024       115       0         0         26         11  104525    solar_hybrid                Jayanagar      2.3.1
+SV-0025         8     618       943        150         20  102911        home_ups               Whitefield      2.2.0
+SV-0026      1018       0         0        123          7  103512        home_ups  Electronic City Phase 1      2.3.1
+SV-0027       231       0         0         66         11  104398        home_ups              Koramangala      2.3.1
+SV-0028        10     609       890        147         21  103029    solar_hybrid               Whitefield      2.3.1
+SV-0029        13     173       275        124         15  103078        home_ups                  Kengeri      1.4.2
+SV-0030       226       0         0         66         11  104386    solar_hybrid              Koramangala      2.2.0
+SV-0031       170       0         0         10          0  104523        home_ups            Sarjapur Road      2.3.1
+SV-0032         9     204       293        123         16  104070    solar_hybrid                  Kengeri      1.4.2
+SV-0033        13     432       571        130          2  103536        home_ups  Electronic City Phase 1      1.3.8
+SV-0034       313       0         0         45          7  104351    solar_hybrid               BTM Layout      2.2.0
+SV-0035       301       0         0         45          7  104342    solar_hybrid               BTM Layout      2.3.1
+SV-0036         3     812      1267        162         22  102452        home_ups   Peenya Industrial Area      1.3.8
+SV-0037       161       0         0         10          0  104515    solar_hybrid            Sarjapur Road      2.3.1
+SV-0038         6     217       290        123         16  104045    solar_hybrid                  Kengeri      2.3.1
+SV-0039       458       0         0         85         10  104162        home_ups                Yelahanka      2.3.1
+SV-0040       214       0         0         67         10  104430  grid_tie_solar              Koramangala      2.3.1
+SV-0041        11     132       185         46          6  104333        home_ups               BTM Layout      2.3.1
+SV-0042      1478       0         0        151         19  103070  grid_tie_solar               Whitefield      2.3.1
+SV-0043         8     855      1266        167         16  102392    solar_hybrid   Peenya Industrial Area      2.3.1
+SV-0044         9     389       619        128          4  103529    solar_hybrid  Electronic City Phase 1      2.3.1
+SV-0045         9      45        79         27         10  104509        home_ups                Jayanagar      2.3.1
+SV-0046         8     271       366         52          3  103990        home_ups                 Kadugodi      1.3.8
+SV-0047         8       9        20         20          2  104575        home_ups              Indiranagar      2.3.1
+SV-0048         7     126       190         45          6  104282        home_ups               BTM Layout      1.4.2
+SV-0049      2207       0         0        162         20  102329        home_ups   Peenya Industrial Area      2.2.0
+SV-0050      2098       0         0        164         18  102398        home_ups   Peenya Industrial Area      2.2.0
+SV-0051         4     107       129         64         13  104385        home_ups              Koramangala      2.3.1
+SV-0052         6      14        17         20          1  104639        home_ups              Indiranagar      2.3.1
+SV-0053       452       0         0         83         12  104132    solar_hybrid                Yelahanka      2.3.1
+SV-0054      1502       0         0        148         23  102823    solar_hybrid               Whitefield      2.3.1
+
+== band totals by system_type
+                a_zero  b_0-10  c_10-100  e_150-180  f_180-200   g_200+
+system_type                                                            
+grid_tie_solar    1831       0         0        267         39   416729
+home_ups          9475    4324      6379       2253        260  2593584
+solar_hybrid      9065    3223      4790       2123        242  2595887
+
+== what does each band look like? (all units)
+        band        n  p_gridW=0  gridW_mean  pv_mean  load_mean  p_dsg  p_chg  p_E05  p_E03  soc_mean
+0     a_zero    20371      0.980       5.437  522.407    400.448  0.678  0.151  0.000  0.048    73.312
+1     b_0-10     7547      1.000       0.000  438.235    382.034  0.750  0.113  0.000  0.111    69.285
+2   c_10-100    11169      1.000       0.000  429.872    380.855  0.750  0.114  0.000  0.111    68.777
+3  e_150-180     4643      1.000       0.000  201.517    392.765  0.827  0.104  0.910  0.082    65.292
+4  f_180-200      541      0.974      12.414  168.228    402.452  0.869  0.098  0.936  0.032    68.556
+5     g_200+  5606200      0.037     216.594  294.213    373.273  0.117  0.102  0.000  0.000    76.157
+
+== run-length of consecutive low-voltage rows (v<100 incl zero) per unit: event count and duration (5-min rows)
+events: 6685  | rows: 39087
+count    6685.0
+mean        5.8
+std         5.9
+min         1.0
+25%         2.0
+50%         4.0
+75%         8.0
+max        61.0
+event length distribution (rows):
+ rows
+1     1109
+2      959
+3      880
+4      690
+5      559
+6      450
+7      362
+8      293
+9      226
+10     200
+11     168
+12     140
+13      91
+14      67
+15      63
+16      74
+17      56
+18      52
+19      29
+20      25
+21      16
+22      23
+23      25
+24      14
+25      15
+26      13
+27      13
+28      12
+29       3
+30      58
+
+events per system_type:
+                 count    sum  median
+system_type                         
+grid_tie_solar    360   1831     4.0
+home_ups         3324  20178     4.0
+solar_hybrid     3001  17078     4.0
+
+events by unit (top):
+            count   sum  median  max     system_type                     area gateway_fw
+device_id                                                                              
+SV-0006      287  2246     5.0   61        home_ups   Peenya Industrial Area      1.4.2
+SV-0050      279  2098     6.0   40        home_ups   Peenya Industrial Area      2.2.0
+SV-0049      276  2207     6.0   60        home_ups   Peenya Industrial Area      2.2.0
+SV-0012      270  2056     5.5   61    solar_hybrid   Peenya Industrial Area      2.3.1
+SV-0043      267  2129     6.0   60    solar_hybrid   Peenya Industrial Area      2.3.1
+SV-0036      267  2082     6.0   39        home_ups   Peenya Industrial Area      1.3.8
+SV-0025      237  1569     5.0   58        home_ups               Whitefield      2.2.0
+SV-0019      233  1469     5.0   57    solar_hybrid               Whitefield      2.3.1
+SV-0028      231  1509     5.0   57    solar_hybrid               Whitefield      2.3.1
+SV-0009      231  1554     5.0   55        home_ups               Whitefield      2.3.1
+SV-0054      224  1502     6.0   57    solar_hybrid               Whitefield      2.3.1
+SV-0011      217  1336     5.0   36        home_ups               Whitefield      2.3.1
+SV-0042      214  1478     5.0   56  grid_tie_solar               Whitefield      2.3.1
+SV-0033      174  1016     4.0   32        home_ups  Electronic City Phase 1      1.3.8
+SV-0044      167  1017     5.0   32    solar_hybrid  Electronic City Phase 1      2.3.1
+SV-0021      163  1007     5.0   32    solar_hybrid  Electronic City Phase 1      2.3.1
+SV-0008      162   990     4.0   31    solar_hybrid  Electronic City Phase 1      2.3.1
+SV-0026      161  1018     4.0   31        home_ups  Electronic City Phase 1      2.3.1
+SV-0041      101   328     2.0   22        home_ups               BTM Layout      2.3.1
+SV-0034      100   313     2.0   22    solar_hybrid               BTM Layout      2.2.0
+SV-0048       96   323     3.0   23        home_ups               BTM Layout      1.4.2
+SV-0015       95   262     2.0   12        home_ups             Marathahalli      2.3.1
+SV-0035       94   301     2.0   23    solar_hybrid               BTM Layout      2.3.1
+SV-0022       94   621     5.0   40        home_ups                 Kadugodi      1.4.2
+SV-0046       90   645     5.0   39        home_ups                 Kadugodi      1.3.8

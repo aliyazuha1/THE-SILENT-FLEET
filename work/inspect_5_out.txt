@@ -1,0 +1,145 @@
+﻿== 2000-01-01 style timestamps in parquet
+timestamp
+2000-01-01    240 
+units: 1
+  device_id           timestamp  grid_voltage_v  grid_power_w  pv_power_w  load_power_w  battery_voltage_v  battery_current_a  battery_soc_pct  battery_soh_pct  battery_temp_c  cell_imbalance_mv battery_status fault_code  cycle_count
+0   SV-0054 2000-01-01 00:00:00           226.7            20         545           428              26.32              -4.39             26.9            100.0            28.0                 10       charging        E00            0
+1   SV-0054 2000-01-01 00:05:00           224.5            20         600           414              26.31              -7.11             27.5            100.0            27.8                  8       charging        E00            0
+2   SV-0054 2000-01-01 00:10:00           227.6            20         624           508              26.26              -4.40             28.0            100.0            28.1                 10       charging        E00            0
+
+== grid_voltage tiny positives (3.0..) vs 0 vs normal: histogram buckets (parquet)
+grid_voltage_v
+(-1.0, 0.01]        20284
+(0.01, 10.0]         3938
+(10.0, 100.0]        5642
+(100.0, 150.0]          0
+(150.0, 180.0]       3606
+(180.0, 200.0]        404
+(200.0, 250.0]    4367296
+
+== sign convention check on fw2 (parquet): mean current by status
+  battery_status     mean_A  med_A
+0       charging -12.165927 -10.34
+1           None        NaN    NaN
+2    discharging   8.919035   6.61
+3           idle  -0.230414  -0.29
+
+== during grid_v==0 (outage candidates) in parquet: what do other fields say?
+battery_status
+discharging    12570
+idle            3091
+charging        2786
+None            1837 
+ fault_code
+E00     12958
+None     6608
+E03       659
+E04        32
+E01        27 
+grid_power_w==0 share: 0.986
+
+voltage 3.0-5 spike rows: status/load sample
+3874
+  device_id           timestamp  grid_voltage_v  grid_power_w  pv_power_w  load_power_w  battery_voltage_v  battery_current_a  battery_soc_pct  battery_soh_pct  battery_temp_c  cell_imbalance_mv battery_status fault_code  cycle_count
+0   SV-0002 2025-05-02 10:25:00             8.7             0      1066.0          1066              55.15               0.00            100.0             96.8            30.5               19.0           idle        E00          331
+1   SV-0002 2025-05-02 10:30:00             9.9             0      1070.0          1070              55.17               0.00            100.0             96.8            30.5               17.0           idle        E00          331
+2   SV-0002 2025-05-03 10:50:00             6.8             0      1042.0          1042              55.17               0.00            100.0             96.8            32.7               18.0           idle        E00          331
+3   SV-0002 2025-05-03 11:00:00             7.6             0      1050.0          1050              55.16               0.00            100.0             96.8            32.5               16.0           idle        E00          331
+4   SV-0002 2025-05-05 20:20:00             5.5             0         0.0           604              54.43              12.59             98.7             96.8            32.4               19.0    discharging        E00          331
+
+== fw1 raw files
+rows 1256935 | unit col sample: ['SV0001' 'SV0006' 'SV0016' 'SV0020' 'SV0022'] | ts dtype: int64
+ts range: 2025-04-30 18:30:00 2026-04-30 18:25:00 (UTC)  -> IST adds 5:30
+ts off 300s grid: 0 | ts < 2025-04-30: 0 | ts > 2026-05-01: 0
+raw err value counts:
+ err
+NaN     942398
+0.0     312708
+1.0       1181
+3.0        215
+5.0        198
+33.0       118
+17.0       117
+raw state counts: {'IDLE': 1102390, 'CHG': 100171, 'DSG': 54374}
+soc>100 rows: 20 values: [np.float64(255.0)]
+raw tbat describe (F):
+ count    1.256935e+06
+mean     8.114598e+01
+std      5.642936e+00
+min     -4.000000e+01
+25%      7.720000e+01
+50%      8.100000e+01
+75%      8.490000e+01
+max      1.067000e+02 
+ tbat == -40 count: 30 | tbat > 120F: 0
+raw ibat mean by state (old: + = charging):
+ state
+CHG      7.796970
+DSG    -14.375119
+IDLE     0.290313
+vac_in==0: 107 | 0<vac<10: 3684
+soh/dv_cell/pv presence by unit:
+            soh      dv      pv     err       n   system_type                    model
+f                                                                                     
+SV-0001       0       0       0       0  104850      home_ups      Suryavolt Aria 1100
+SV-0006       0       0       0       0  104833      home_ups  Suryavolt Aria Max 1600
+SV-0016  104804  104804  104804  104804  104804  solar_hybrid    Suryavolt Helios 1150
+SV-0020       0       0       0       0  104998      home_ups       Suryavolt Aria 800
+SV-0022       0       0       0       0  104823      home_ups  Suryavolt Aria Max 1600
+SV-0023  104695  104695  104695  104695  104695  solar_hybrid    Suryavolt Helios 1800
+SV-0029       0       0       0       0  103678      home_ups      Suryavolt Aria 1100
+SV-0032  105038  105038  105038  105038  105038  solar_hybrid    Suryavolt Helios 1800
+SV-0033       0       0       0       0  104765      home_ups      Suryavolt Aria 1100
+SV-0036       0       0       0       0  104718      home_ups      Suryavolt Aria 1100
+SV-0046       0       0       0       0  104759      home_ups      Suryavolt Aria 1100
+SV-0048       0       0       0       0  104974      home_ups       Suryavolt Aria 800
+
+== battery_soh behaviour (parquet): reports once daily? unique values per unit-day sample
+SV-0002 distinct soh per day (median): 1.0 | soh first/last: 96.8 95.1
+
+== PV signal sanity: hybrid/grid-tie pv peak vs pv_capacity_wp (parquet max pv per unit / capacity)
+           pv_max     system_type  pv_capacity_wp                   model  ratio
+device_id                                                                       
+SV-0018    1182.0    solar_hybrid            3000   Suryavolt Helios 3750   0.39
+SV-0019    2181.0    solar_hybrid            4000   Suryavolt Helios 3750   0.55
+SV-0004    2228.0    solar_hybrid            4000   Suryavolt Helios 3750   0.56
+SV-0021    1669.0    solar_hybrid            3000   Suryavolt Helios 3750   0.56
+SV-0013    2513.0    solar_hybrid            4000   Suryavolt Helios 3750   0.63
+SV-0017    1022.0    solar_hybrid            1500   Suryavolt Helios 1800   0.68
+SV-0002    2050.0    solar_hybrid            3000   Suryavolt Helios 3750   0.68
+SV-0038    1114.0    solar_hybrid            1500   Suryavolt Helios 1800   0.74
+SV-0035    2374.0    solar_hybrid            3000   Suryavolt Helios 3750   0.79
+SV-0028    2360.0    solar_hybrid            3000   Suryavolt Helios 3750   0.79
+SV-0008    2466.0    solar_hybrid            3000   Suryavolt Helios 3750   0.82
+SV-0054    1250.0    solar_hybrid            1500   Suryavolt Helios 2750   0.83
+SV-0007    1267.0    solar_hybrid            1500   Suryavolt Helios 2750   0.84
+SV-0042    3356.0  grid_tie_solar            4000  Suryavolt Helios GT 5K   0.84
+SV-0037    2508.0    solar_hybrid            3000   Suryavolt Helios 3750   0.84
+SV-0010    2557.0  grid_tie_solar            3000  Suryavolt Helios GT 3K   0.85
+SV-0012    4262.0    solar_hybrid            5000   Suryavolt Helios 8750   0.85
+SV-0014    2118.0    solar_hybrid            2500   Suryavolt Helios 3750   0.85
+SV-0053    2580.0    solar_hybrid            3000   Suryavolt Helios 3750   0.86
+SV-0024    1716.0    solar_hybrid            2000   Suryavolt Helios 2750   0.86
+SV-0044    1284.0    solar_hybrid            1500   Suryavolt Helios 1800   0.86
+SV-0034     530.0    solar_hybrid             600   Suryavolt Helios 1800   0.88
+SV-0043    1761.0    solar_hybrid            2000   Suryavolt Helios 3750   0.88
+SV-0030    2222.0    solar_hybrid            2500   Suryavolt Helios 3750   0.89
+SV-0003    2671.0  grid_tie_solar            3000  Suryavolt Helios GT 3K   0.89
+SV-0040    4479.0  grid_tie_solar            5000  Suryavolt Helios GT 5K   0.90
+
+== units with pv capacity==0 but pv reports: 0  | home_ups with pv_capacity>0: 0
+hybrid settings blank: 5 | non-hybrid with settings: 0
+area_type by area:
+ area                     area_type  
+BTM Layout               Residential    4
+Electronic City Phase 1  IT Corridor    5
+Indiranagar              Commercial     4
+Jayanagar                Residential    4
+Kadugodi                 Residential    4
+Kengeri                  Semi-Urban     4
+Koramangala              Commercial     5
+Marathahalli             Mixed          3
+Peenya Industrial Area   Commercial     6
+Sarjapur Road            Mixed          4
+Whitefield               IT Corridor    7
+Yelahanka                Residential    4

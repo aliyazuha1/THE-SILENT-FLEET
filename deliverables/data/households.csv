@@ -1,0 +1,55 @@
+device_id,system_type,model,area,area_type,rated_w,rated_va,system_voltage_v,battery_chemistry,battery_capacity_ah,nominal_kwh,pv_capacity_wp,battery_age_months,load_kwh_day,load_max_w,load_peak_ratio,pv_kwh_day,pv_p995_ratio,grid_import_kwh_day,outage_hours,score,tier,drivers
+SV-0001,home_ups,Suryavolt Aria 1100,Sarjapur Road,Mixed,760,950,12.0,lead_acid,150.0,1.8,0,39.3,3.76,622.0,0.82,0.0,,4.24,12.83,25,CALL THIS MONTH,OLD_LEAD_ACID
+SV-0002,solar_hybrid,Suryavolt Helios 3750,Koramangala,Commercial,3000,3750,48.0,lfp,100.0,4.8,3000,19.9,15.92,3614.0,1.2,0.04,0.02,16.84,17.25,55,CALL THIS WEEK,SOLAR_NOT_DELIVERING;SOLAR_WASTED
+SV-0003,grid_tie_solar,Suryavolt Helios GT 3K,Jayanagar,Residential,3000,3000,,none,,,3000,,,,,12.66,0.82,0.0,8.25,0,HEALTHY,
+SV-0004,solar_hybrid,Suryavolt Helios 3750,Sarjapur Road,Mixed,3000,3750,48.0,lfp,50.0,2.4,4000,23.4,13.53,3742.0,1.25,7.34,0.41,6.93,13.17,50,CALL THIS WEEK,BATTERY_WEAR;SOLAR_WASTED
+SV-0005,home_ups,Suryavolt Aria Pro 1100,Yelahanka,Residential,880,1100,12.0,lead_acid,100.0,1.2,0,28.1,7.7,782.0,0.89,0.0,,8.2,36.17,0,HEALTHY,
+SV-0006,home_ups,Suryavolt Aria Max 1600,Peenya Industrial Area,Commercial,1120,1400,24.0,lead_acid,100.0,2.4,0,38.3,9.92,990.0,0.88,0.0,,10.52,185.92,45,CALL THIS MONTH,OLD_LEAD_ACID;HIGH_OUTAGE_AREA;HEAVY_CYCLING
+SV-0007,solar_hybrid,Suryavolt Helios 2750,Marathahalli,Mixed,2200,2750,24.0,lfp,100.0,2.4,1500,24.8,15.04,3597.0,1.64,5.68,0.76,10.01,20.25,85,CALL THIS WEEK,BATTERY_WEAR;OVERLOAD;RUNS_HOT;SHUTS_OFF_IN_OUTAGE
+SV-0008,solar_hybrid,Suryavolt Helios 3750,Electronic City Phase 1,IT Corridor,3000,3750,48.0,lfp,200.0,9.6,3000,22.0,6.6,3708.0,1.24,7.53,0.69,0.48,81.92,5,HEALTHY,HIGH_OUTAGE_AREA
+SV-0009,home_ups,Suryavolt Aria Pro 1100,Whitefield,IT Corridor,880,1100,12.0,lead_acid,100.0,1.2,0,20.4,7.58,777.0,0.88,0.0,,8.12,128.5,15,MONITOR,HEAVY_CYCLING;HIGH_OUTAGE_AREA
+SV-0010,grid_tie_solar,Suryavolt Helios GT 3K,Indiranagar,Commercial,3000,3000,,none,,,3000,,,,,12.09,0.79,0.0,2.25,0,HEALTHY,
+SV-0011,home_ups,Suryavolt Aria Pro 1000,Whitefield,IT Corridor,800,1000,12.0,lead_acid,100.0,1.2,0,20.3,7.68,1772.0,2.22,0.0,,8.21,110.67,60,CALL THIS WEEK,OVERLOAD;RUNS_HOT;HEAVY_CYCLING;HIGH_OUTAGE_AREA
+SV-0012,solar_hybrid,Suryavolt Helios 8750,Peenya Industrial Area,Commercial,7000,8750,48.0,lfp,300.0,14.4,5000,18.9,19.0,8339.0,1.19,18.15,0.77,2.35,170.5,10,MONITOR,HIGH_OUTAGE_AREA
+SV-0013,solar_hybrid,Suryavolt Helios 3750,Kadugodi,Residential,3000,3750,48.0,lfp,50.0,2.4,4000,25.2,13.45,3625.0,1.21,7.37,0.41,6.82,54.42,65,CALL THIS WEEK,BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;SOLAR_WASTED
+SV-0014,solar_hybrid,Suryavolt Helios 3750,Indiranagar,Commercial,3000,3750,48.0,lfp,100.0,4.8,2500,16.9,15.46,4201.0,1.4,8.29,0.74,8.08,3.08,55,CALL THIS WEEK,BATTERY_WEAR;RUNS_HOT
+SV-0015,home_ups,Suryavolt Aria Connect 1650,Marathahalli,Mixed,1040,1300,24.0,lead_acid,150.0,3.6,0,23.0,8.98,2121.0,2.04,0.0,,9.47,20.42,30,CALL THIS MONTH,OVERLOAD;RUNS_HOT
+SV-0016,solar_hybrid,Suryavolt Helios 1150,Jayanagar,Residential,920,1150,12.0,lfp,100.0,1.2,400,30.4,4.81,1106.0,1.2,1.64,0.8,3.9,8.67,20,MONITOR,BATTERY_WEAR;SETTINGS_UNKNOWN
+SV-0017,solar_hybrid,Suryavolt Helios 1800,Marathahalli,Mixed,1440,1800,24.0,lfp,50.0,1.2,1500,22.6,7.38,1747.0,1.21,3.82,0.56,4.19,22.17,50,CALL THIS WEEK,BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;RUNS_HOT
+SV-0018,solar_hybrid,Suryavolt Helios 3750,Yelahanka,Residential,3000,3750,48.0,lfp,100.0,4.8,3000,21.8,9.08,3733.0,1.24,0.05,0.06,10.0,38.58,55,CALL THIS WEEK,SOLAR_NOT_DELIVERING;SOLAR_WASTED
+SV-0019,solar_hybrid,Suryavolt Helios 3750,Whitefield,IT Corridor,3000,3750,48.0,lfp,50.0,2.4,4000,25.0,12.4,3651.0,1.22,6.92,0.4,6.23,121.08,70,CALL THIS WEEK,BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;SOLAR_WASTED;HIGH_OUTAGE_AREA
+SV-0020,home_ups,Suryavolt Aria 800,Kengeri,Semi-Urban,620,775,12.0,lead_acid,100.0,1.2,0,37.5,6.57,544.0,0.88,0.0,,7.07,39.92,25,CALL THIS MONTH,OLD_LEAD_ACID
+SV-0021,solar_hybrid,Suryavolt Helios 3750,Electronic City Phase 1,IT Corridor,3000,3750,48.0,lfp,100.0,4.8,3000,28.9,13.52,3540.0,1.18,0.13,0.15,14.36,83.25,65,CALL THIS WEEK,SOLAR_NOT_DELIVERING;SOLAR_WASTED;SETTINGS_UNKNOWN;HIGH_OUTAGE_AREA
+SV-0022,home_ups,Suryavolt Aria Max 1600,Kadugodi,Residential,1120,1400,24.0,lead_acid,100.0,2.4,0,34.6,9.42,1000.0,0.89,0.0,,9.94,50.75,12,MONITOR,OLD_LEAD_ACID
+SV-0023,solar_hybrid,Suryavolt Helios 1800,Kadugodi,Residential,1440,1800,24.0,lfp,100.0,2.4,1000,41.2,12.78,3218.0,2.23,4.07,0.79,9.27,48.33,40,CALL THIS MONTH,SHUTS_OFF_IN_OUTAGE;OVERLOAD;SETTINGS_UNKNOWN
+SV-0024,solar_hybrid,Suryavolt Helios 2750,Jayanagar,Residential,2200,2750,24.0,lfp,200.0,4.8,2000,24.6,4.63,2633.0,1.2,5.33,0.73,0.56,8.17,15,MONITOR,BATTERY_WEAR
+SV-0025,home_ups,Suryavolt Aria Connect 1650,Whitefield,IT Corridor,1040,1300,24.0,lead_acid,150.0,3.6,0,35.2,9.11,2354.0,2.26,0.0,,9.65,130.0,47,CALL THIS MONTH,OVERLOAD;OLD_LEAD_ACID;HIGH_OUTAGE_AREA
+SV-0026,home_ups,Suryavolt Aria Pro 1000,Electronic City Phase 1,IT Corridor,800,1000,12.0,lead_acid,150.0,1.8,0,32.9,3.76,647.0,0.81,0.0,,4.26,84.33,17,MONITOR,OLD_LEAD_ACID;HIGH_OUTAGE_AREA
+SV-0027,home_ups,Suryavolt Aria Pro 2250,Koramangala,Commercial,1800,2250,24.0,lead_acid,150.0,3.6,0,17.7,6.05,2221.0,1.23,0.0,,6.54,18.17,0,HEALTHY,
+SV-0028,solar_hybrid,Suryavolt Helios 3750,Whitefield,IT Corridor,3000,3750,48.0,lfp,200.0,9.6,3000,18.4,6.59,3447.0,1.15,7.49,0.68,0.5,124.67,10,MONITOR,SETTINGS_UNKNOWN;HIGH_OUTAGE_AREA
+SV-0029,home_ups,Suryavolt Aria 1100,Kengeri,Semi-Urban,760,950,12.0,lead_acid,150.0,1.8,0,36.1,3.12,576.0,0.76,0.0,,3.61,37.33,25,CALL THIS MONTH,OLD_LEAD_ACID
+SV-0030,solar_hybrid,Suryavolt Helios 3750,Koramangala,Commercial,3000,3750,48.0,lfp,100.0,4.8,2500,19.7,26.48,7232.0,2.41,10.14,0.81,17.07,17.75,55,CALL THIS WEEK,OVERLOAD;BATTERY_WEAR;RUNS_HOT
+SV-0031,home_ups,Suryavolt Aria Connect 3750,Sarjapur Road,Mixed,3000,3750,48.0,lead_acid,150.0,7.2,0,16.4,3.17,3742.0,1.25,0.0,,3.66,12.5,0,HEALTHY,
+SV-0032,solar_hybrid,Suryavolt Helios 1800,Kengeri,Semi-Urban,1440,1800,24.0,lfp,100.0,2.4,500,35.0,8.15,1740.0,1.21,1.98,0.76,6.97,41.42,15,MONITOR,SHUTS_OFF_IN_OUTAGE;SETTINGS_UNKNOWN
+SV-0033,home_ups,Suryavolt Aria 1100,Electronic City Phase 1,IT Corridor,760,950,12.0,lead_acid,100.0,1.2,0,39.2,7.09,678.0,0.89,0.0,,7.61,83.42,30,CALL THIS MONTH,OLD_LEAD_ACID;HIGH_OUTAGE_AREA
+SV-0034,solar_hybrid,Suryavolt Helios 1800,BTM Layout,Residential,1440,1800,24.0,lfp,100.0,2.4,600,19.7,7.53,1746.0,1.21,2.53,0.81,5.83,24.33,3,HEALTHY,GRID_CHARGING
+SV-0035,solar_hybrid,Suryavolt Helios 3750,BTM Layout,Residential,3000,3750,48.0,lfp,200.0,9.6,3000,21.2,6.5,3530.0,1.18,7.34,0.68,0.54,24.08,0,HEALTHY,
+SV-0036,home_ups,Suryavolt Aria 1100,Peenya Industrial Area,Commercial,760,950,12.0,lead_acid,100.0,1.2,0,35.6,7.25,2360.0,3.11,0.0,,7.8,172.83,82,CALL THIS WEEK,OVERLOAD;RUNS_HOT;OLD_LEAD_ACID;HIGH_OUTAGE_AREA;HEAVY_CYCLING
+SV-0037,solar_hybrid,Suryavolt Helios 3750,Sarjapur Road,Mixed,3000,3750,48.0,lfp,200.0,9.6,3000,15.4,6.52,3700.0,1.23,7.42,0.69,0.5,12.25,0,HEALTHY,
+SV-0038,solar_hybrid,Suryavolt Helios 1800,Kengeri,Semi-Urban,1440,1800,24.0,lfp,50.0,1.2,1500,24.6,7.43,1766.0,1.23,3.83,0.56,4.22,42.25,65,CALL THIS WEEK,BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;RUNS_HOT
+SV-0039,home_ups,Suryavolt Aria Pro 1000,Yelahanka,Residential,800,1000,12.0,lead_acid,150.0,1.8,0,33.6,2.96,617.0,0.77,0.0,,3.44,37.25,12,MONITOR,OLD_LEAD_ACID
+SV-0040,grid_tie_solar,Suryavolt Helios GT 5K,Koramangala,Commercial,5000,5000,,none,,,5000,,,,,21.23,0.82,0.0,17.58,0,HEALTHY,
+SV-0041,home_ups,Suryavolt Aria Pro 1100,BTM Layout,Residential,880,1100,12.0,lead_acid,150.0,1.8,0,35.5,6.27,1564.0,1.78,0.0,,6.76,26.08,42,CALL THIS MONTH,OVERLOAD;OLD_LEAD_ACID
+SV-0042,grid_tie_solar,Suryavolt Helios GT 5K,Whitefield,IT Corridor,5000,5000,,none,,,4000,,,,,15.57,0.77,0.0,123.08,5,HEALTHY,HIGH_OUTAGE_AREA
+SV-0043,solar_hybrid,Suryavolt Helios 3750,Peenya Industrial Area,Commercial,3000,3750,48.0,lfp,100.0,4.8,2000,22.6,25.85,6642.0,2.21,8.23,0.81,18.31,176.33,100,CALL THIS WEEK,SHUTS_OFF_IN_OUTAGE;OVERLOAD;BATTERY_WEAR;RUNS_HOT;HIGH_OUTAGE_AREA
+SV-0044,solar_hybrid,Suryavolt Helios 1800,Electronic City Phase 1,IT Corridor,1440,1800,24.0,lfp,50.0,1.2,1500,18.9,13.85,3369.0,2.34,5.2,0.67,9.23,83.92,145,CALL THIS WEEK,BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;RUNS_HOT;OVERLOAD;HIGH_OUTAGE_AREA
+SV-0045,home_ups,Suryavolt Aria Connect 1650,Jayanagar,Residential,1040,1300,24.0,lead_acid,150.0,3.6,0,38.9,8.92,2036.0,1.96,0.0,,9.4,9.75,55,CALL THIS WEEK,OVERLOAD;OLD_LEAD_ACID
+SV-0046,home_ups,Suryavolt Aria 1100,Kadugodi,Residential,760,950,12.0,lead_acid,150.0,1.8,0,39.5,4.77,1291.0,1.7,0.0,,5.27,53.08,35,CALL THIS MONTH,OLD_LEAD_ACID;OVERLOAD
+SV-0047,home_ups,Suryavolt Aria Connect 3750,Indiranagar,Commercial,3000,3750,48.0,lead_acid,150.0,7.2,0,26.6,3.85,3671.0,1.22,0.0,,4.33,2.25,0,HEALTHY,
+SV-0048,home_ups,Suryavolt Aria 800,BTM Layout,Residential,620,775,12.0,lead_acid,100.0,1.2,0,39.4,3.08,536.0,0.86,0.0,,3.57,26.0,25,CALL THIS MONTH,OLD_LEAD_ACID
+SV-0049,home_ups,Suryavolt Aria Pro 1100,Peenya Industrial Area,Commercial,880,1100,12.0,lead_acid,150.0,1.8,0,39.7,6.95,2269.0,2.58,0.0,,7.51,183.25,75,CALL THIS WEEK,OVERLOAD;OLD_LEAD_ACID;HIGH_OUTAGE_AREA;HEAVY_CYCLING
+SV-0050,home_ups,Suryavolt Aria Pro 2250,Peenya Industrial Area,Commercial,1800,2250,24.0,lead_acid,150.0,3.6,0,25.8,5.35,2171.0,1.21,0.0,,5.9,173.67,10,MONITOR,HIGH_OUTAGE_AREA
+SV-0051,home_ups,Suryavolt Aria Pro 1100,Koramangala,Commercial,880,1100,12.0,lead_acid,150.0,1.8,0,21.3,6.24,1536.0,1.75,0.0,,6.73,19.5,30,CALL THIS MONTH,OVERLOAD
+SV-0052,home_ups,Suryavolt Aria Pro 1100,Indiranagar,Commercial,880,1100,12.0,lead_acid,150.0,1.8,0,36.1,3.77,720.0,0.82,0.0,,4.25,2.25,25,CALL THIS MONTH,OLD_LEAD_ACID
+SV-0053,solar_hybrid,Suryavolt Helios 3750,Yelahanka,Residential,3000,3750,48.0,lfp,200.0,9.6,3000,18.2,7.53,3876.0,1.29,7.77,0.73,1.16,36.92,0,HEALTHY,
+SV-0054,solar_hybrid,Suryavolt Helios 2750,Whitefield,IT Corridor,2200,2750,24.0,lfp,100.0,2.4,1500,27.1,14.89,3723.0,1.69,5.68,0.75,9.85,124.67,120,CALL THIS WEEK,BATTERY_WEAR;SHUTS_OFF_IN_OUTAGE;RUNS_HOT;OVERLOAD;HIGH_OUTAGE_AREA

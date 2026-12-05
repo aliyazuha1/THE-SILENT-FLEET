@@ -1,0 +1,161 @@
+﻿python.exe : 
+C:\Users\Aliya\OneDrive\Desktop\SILENT_FLEET_HACKATHON\work\inspect_4_parquet_quality.py:51: 
+DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is 
+deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. 
+Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns 
+after groupby to silence this warning.
+At line:1 char:1
++ & 'C:\Users\Aliya\anaconda3\python.exe' .\work\inspect_4_parquet_qual ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Aliya\...e this warning.:String) [], RemoteExcept 
+   ion
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  print(fc.groupby("model").apply(lambda g: round(g.null_fault.sum() / g.n.sum(), 3)).to_string())
+== parquet overview
+shape: (1, 4)
+ΓöîΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÉ
+Γöé rows    Γöå devices Γöå ts_min              Γöå ts_max              Γöé
+Γöé ---     Γöå ---     Γöå ---                 Γöå ---                 Γöé
+Γöé u32     Γöå u32     Γöå datetime[╬╝s]        Γöå datetime[╬╝s]        Γöé
+Γò₧ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓò¬ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓò¬ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓò¬ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòí
+Γöé 4401170 Γöå 42      Γöå 2000-01-01 00:00:00 Γöå 2026-04-30 23:55:00 Γöé
+ΓööΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö┤ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö┤ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö┤ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÿ
+duplicate (device,timestamp) keys: 5812
+full-row duplicate rows: 5804
+timestamps outside May-2025..Apr-2026: 240
+timestamps not on 5-min grid: 0
+fw1 devices present in parquet: []
+
+== null counts + min/max per column (parquet = all fw2 units)
+                       nulls      min      max
+grid_voltage_v           0.0     0.00   245.10
+grid_power_w             0.0 -4479.00  8038.00
+pv_power_w         1677085.0     0.00  4479.00
+load_power_w        419115.0     0.00  8339.00
+battery_voltage_v   419115.0    10.77    56.92
+battery_current_a   419115.0   -69.71   107.30
+battery_soc_pct     419115.0     0.00   255.00
+battery_soh_pct    2096200.0    85.90   100.00
+battery_temp_c      419115.0   -40.00    41.00
+cell_imbalance_mv  2096200.0     3.00   218.00
+cycle_count         419115.0     0.00   631.00
+
+== impossible / suspicious value counts (parquet, fw2)
+soc>100                     66
+soc<0                        0
+soc==0                      23
+temp<=-40 (sentinel?)       83
+temp>=60                     0
+temp==-40 exactly           83
+grid_v==0                20284
+grid_v<150 &>0            9580
+grid_v>260                   0
+batt_v<=0                    0
+pv>0 at night(0-4h)         48
+load_w<0                     0
+pv<0                         0
+soh>100                      0
+cell_imb>150              4054
+
+== value domains
+shape: (4, 2)
+ΓöîΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÉ
+Γöé battery_status Γöå len     Γöé
+Γöé ---            Γöå ---     Γöé
+Γöé str            Γöå u32     Γöé
+Γò₧ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓò¬ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòí
+Γöé idle           Γöå 2961991 Γöé
+Γöé discharging    Γöå 585569  Γöé
+Γöé charging       Γöå 434495  Γöé
+Γöé null           Γöå 419115  Γöé
+ΓööΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö┤ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÿ
+shape: (6, 2)
+ΓöîΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÉ
+Γöé fault_code Γöå len     Γöé
+Γöé ---        Γöå ---     Γöé
+Γöé str        Γöå u32     Γöé
+Γò₧ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓò¬ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòí
+Γöé E00        Γöå 3415685 Γöé
+Γöé null       Γöå 943494  Γöé
+Γöé E01        Γöå 26181   Γöé
+Γöé E04        Γöå 11266   Γöé
+Γöé E05        Γöå 2766    Γöé
+Γöé E03        Γöå 1778    Γöé
+ΓööΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö┤ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÿ
+null battery_status by unit type:
+                null_status        n
+system_type                         
+grid_tie_solar       419115   419115
+home_ups                  0  1677085
+solar_hybrid              0  2304970
+
+null fault_code share per model (models that never report faults):
+model
+Suryavolt Aria Connect 1650    0.0
+Suryavolt Aria Connect 3750    0.0
+Suryavolt Aria Pro 1000        1.0
+Suryavolt Aria Pro 1100        1.0
+Suryavolt Aria Pro 2250        0.0
+Suryavolt Helios 1800          0.0
+Suryavolt Helios 2750          0.0
+Suryavolt Helios 3750          0.0
+Suryavolt Helios 8750          0.0
+Suryavolt Helios GT 3K         0.0
+Suryavolt Helios GT 5K         0.0
+
+== soc sentinel / suspicious by unit (count soc>100, temp==-40)
+           soc_gt100  temp_m40  gv_zero  gv_min_pos   system_type
+device_id                                                        
+SV-0043            1         3        8         3.0  solar_hybrid
+SV-0021            3         0        7         3.0  solar_hybrid
+SV-0018            1         4      469       158.3  solar_hybrid
+SV-0052            1         2        6         3.3      home_ups
+SV-0015            3         0      262       161.5      home_ups
+SV-0026            3         2     1018       158.0      home_ups
+SV-0054            2         3     1503       158.5  solar_hybrid
+SV-0053            3         2      454       158.6  solar_hybrid
+SV-0008            2         1      991       157.0  solar_hybrid
+SV-0002            1         4        7         3.0  solar_hybrid
+SV-0005            0         4       10         3.0      home_ups
+SV-0038            1         5        6         3.0  solar_hybrid
+SV-0050            5         3     2098       156.5      home_ups
+SV-0012            3         1     2058       156.3  solar_hybrid
+SV-0017            1         1        7         3.1  solar_hybrid
+SV-0014            1         1       10         3.6  solar_hybrid
+SV-0051            3         4        4         3.0      home_ups
+SV-0028            0         2       10         3.0  solar_hybrid
+SV-0037            1         4      161       166.0  solar_hybrid
+SV-0025            4         3        8         3.0      home_ups
+SV-0045            1         1        9         3.3      home_ups
+SV-0009            1         4     1554       157.7      home_ups
+SV-0007            1         2      255       162.0  solar_hybrid
+SV-0047            1         0        8         4.6      home_ups
+SV-0049            1         3     2211       156.8      home_ups
+SV-0004            2         2       14         3.0  solar_hybrid
+SV-0030            3         2      227       161.1  solar_hybrid
+SV-0044            3         2        9         3.0  solar_hybrid
+SV-0034            1         2      313       160.4  solar_hybrid
+SV-0039            0         1      458       159.9      home_ups
+SV-0024            2         2      115       161.7  solar_hybrid
+SV-0035            1         2      301       158.3  solar_hybrid
+SV-0027            4         4      232       159.1      home_ups
+SV-0013            2         1      658       159.4  solar_hybrid
+SV-0011            1         2     1336       157.8      home_ups
+SV-0019            1         2     1469       156.8  solar_hybrid
+SV-0041            2         2       11         3.0      home_ups
+units with any grid_v==0: 42 / 42 | total zero rows: 20284
+
+== big time gaps in parquet (>1h) per unit
+           count       max
+device_id                 
+SV-0054        2  13321685
+SV-0002        1      6220
+SV-0012        1      3065
+
+rows where gap_min>60 sample:
+   device_id           timestamp   gap_min
+2   SV-0054 2025-05-01 00:00:00  13321685
+0   SV-0002 2026-02-14 07:35:00      6220
+1   SV-0012 2025-09-06 18:30:00      3065
+3   SV-0054 2025-10-20 05:40:00      1205

@@ -1,0 +1,53 @@
+﻿           ov_share_pct  ov_days_pct  ov_peak_hour  p99_load_w  reports_faults                        model  rated_w
+device_id                                                                                                           
+SV-0030             6.1         43.0          14.0      4111.0             1.0        Suryavolt Helios 3750     3000
+SV-0043             6.1         42.7          16.0      4047.0             1.0        Suryavolt Helios 3750     3000
+SV-0045             3.3         37.3          22.0      1179.0             1.0  Suryavolt Aria Connect 1650     1040
+SV-0011             5.1         36.4           1.0      1006.0             0.0      Suryavolt Aria Pro 1000      800
+SV-0036             4.7         35.3           1.0       952.0             0.0          Suryavolt Aria 1100      760
+SV-0041             2.6         32.3           0.0       974.0             0.0      Suryavolt Aria Pro 1100      880
+SV-0049             2.6         32.1           1.0       971.0             0.0      Suryavolt Aria Pro 1100      880
+SV-0025             3.2         30.7          20.0      1268.0             1.0  Suryavolt Aria Connect 1650     1040
+SV-0051             2.6         30.7           1.0       976.0             0.0      Suryavolt Aria Pro 1100      880
+SV-0015             2.9         29.3          20.0      1259.0             1.0  Suryavolt Aria Connect 1650     1040
+SV-0044             1.5         21.6          21.0      1524.0             1.0        Suryavolt Helios 1800     1440
+SV-0007             0.7         17.0          22.0      2112.0             1.0        Suryavolt Helios 2750     2200
+SV-0054             0.7         15.3          21.0      2093.0             1.0        Suryavolt Helios 2750     2200
+SV-0023             1.1         13.2          21.0      1469.0             1.0        Suryavolt Helios 1800     1440
+SV-0046             1.5         11.2           1.0       837.0             0.0          Suryavolt Aria 1100      760
+SV-0053             0.1          1.1          22.0      1785.0             1.0        Suryavolt Helios 3750     3000
+SV-0034             0.0          0.0          13.0       768.0             1.0        Suryavolt Helios 1800     1440
+SV-0014             0.1          0.0          21.0      2435.0             1.0        Suryavolt Helios 3750     3000
+SV-0038             0.0          0.0          11.0       757.0             1.0        Suryavolt Helios 1800     1440
+SV-0048             0.0          0.0           NaN       277.0             0.0           Suryavolt Aria 800      620
+SV-0010             0.0          0.0           NaN         NaN             1.0       Suryavolt Helios GT 3K     3000
+SV-0012             0.0          0.0          13.0      2359.0             1.0        Suryavolt Helios 8750     7000
+SV-0008             0.0          0.0          14.0       796.0             1.0        Suryavolt Helios 3750     3000
+SV-0039             0.0          0.0           NaN       286.0             0.0      Suryavolt Aria Pro 1000      800
+          replaced_on  dod_before_repl  dod_after_repl  soh_last  soh_slope_pm_clean  months_to_80_soh  imb_last30  imb_prev60  imb_slope_recent_pm
+device_id                                                                                                                                          
+SV-0002           NaN              NaN             NaN      95.1               -0.13            113.08       29.55       27.66                 1.23
+SV-0004    2026-01-24            80.95           83.11      97.8               -0.69             25.88       16.13       11.96                 2.72
+SV-0007           NaN              NaN             NaN      89.7               -0.45             21.68       60.93       55.55                 3.45
+SV-0008           NaN              NaN             NaN      92.3               -0.32             38.53       28.93       26.06                 1.86
+SV-0012           NaN              NaN             NaN      93.1               -0.31             42.28       27.19       24.38                 1.82
+SV-0013           NaN              NaN             NaN      87.5               -0.55             13.73       49.69       45.60                 2.52
+SV-0014           NaN              NaN             NaN      88.2               -0.52             15.90       55.63       51.90                 2.47
+SV-0016           NaN              NaN             NaN      91.3               -0.40             28.05       35.02       31.69                 2.19
+SV-0017           NaN              NaN             NaN      89.4               -0.60             15.75       53.54       48.96                 2.79
+SV-0018           NaN              NaN             NaN      95.3               -0.13            116.29       27.52       25.67                 1.19
+SV-0019           NaN              NaN             NaN      87.3               -0.55             13.29       45.80       41.85                 2.62
+SV-0021           NaN              NaN             NaN      95.5               -0.13            117.14       28.10       26.26                 1.18
+SV-0023           NaN              NaN             NaN      93.1               -0.26             51.04       54.36       51.29                 1.95
+SV-0024           NaN              NaN             NaN      91.8               -0.41             28.84       34.93       31.90                 1.96
+SV-0028           NaN              NaN             NaN      93.2               -0.33             39.44       29.06       26.12                 1.90
+SV-0030           NaN              NaN             NaN      91.6               -0.31             36.90       60.29       56.58                 2.18
+SV-0032           NaN              NaN             NaN      92.9               -0.33             39.23       31.41       28.42                 1.94
+SV-0034           NaN              NaN             NaN      92.0               -0.35             34.33       37.43       34.28                 2.06
+SV-0035    2025-08-29            49.68           48.12      97.5               -0.29             60.29       19.24       16.56                 1.75
+SV-0037    2025-11-05            49.75           47.10      98.0               -0.33             54.81       16.74       13.84                 1.85
+SV-0038           NaN              NaN             NaN      87.5               -0.59             12.82       49.37       45.15                 2.89
+SV-0043           NaN              NaN             NaN      90.8               -0.28             37.95       57.96       54.48                 2.03
+SV-0044           NaN              NaN             NaN      85.9               -0.64              9.21       76.81       70.13                 4.42
+SV-0053           NaN              NaN             NaN      92.2               -0.35             35.18       32.22       28.65                 2.25
+SV-0054    2025-10-20            37.13           67.38      95.9               -0.63             25.29       26.15       20.33                 3.79

@@ -1,0 +1,14 @@
+﻿{
+ "pv_yield_kwh_per_kwp_day_fleet": 4.13,
+ "pv_yield_by_area_gridtie": {
+  "Indiranagar": 4.03,
+  "Jayanagar": 4.22,
+  "Koramangala": 4.25,
+  "Whitefield": 3.89
+ },
+ "pv_yield_note": "median of 4 grid-tie units over 12 months (no battery curtailment); hybrids with delivering panels average 3.10 because their battery fills and surplus has nowhere to go",
+ "daytime_load_share_9_16": 0.312,
+ "hybrid_grid_export_kwh_day_median": 0.0
+}
+hourly load share (0-23): {0: 0.038, 1: 0.038, 2: 0.029, 3: 0.029, 4: 0.028, 5: 0.025, 6: 0.039, 7: 0.053, 8: 0.033, 9: 0.033, 10: 0.043, 11: 0.046, 12: 0.046, 13: 0.048, 14: 0.048, 15: 0.048, 16: 0.047, 17: 0.04, 18: 0.037, 19: 0.054, 20: 0.064, 21: 0.052, 22: 0.042, 23: 0.039}
+['area_outage_durations.csv', 'area_scorecard.csv', 'catalogue.csv', 'households.csv', 'params.json']

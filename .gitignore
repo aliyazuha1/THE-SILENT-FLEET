@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+silent_fleet_data/telemetry/
+silent_fleet_data/all_devices.parquet
+
+work/*.parquet

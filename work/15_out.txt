@@ -1,0 +1,39 @@
+﻿== robustness of area ranking (outage hours/unit)
+                          all_candidates  HIGH_only  no_area_corroboration  main_HIGH+MEDIUM
+area                                                                                       
+Peenya Industrial Area            178.0      173.6                  176.1             177.1
+Whitefield                        124.0      119.8                  122.3             123.2
+Electronic City Phase 1            84.1       78.5                   82.7              83.4
+Kadugodi                           52.3       49.5                   51.4              51.6
+Kengeri                            41.0       39.6                   40.1              40.2
+Yelahanka                          38.0       35.8                   36.9              37.2
+BTM Layout                         26.4       20.8                   24.0              25.1
+Marathahalli                       22.1       16.1                   19.8              20.9
+Koramangala                        18.8       13.9                   16.6              18.0
+Sarjapur Road                      14.3        9.2                   11.6              12.7
+Jayanagar                           9.9        6.1                    7.9               8.7
+Indiranagar                         3.2        1.2                    1.9               2.5
+Spearman vs main: {'all_candidates': np.float64(1.0), 'HIGH_only': np.float64(1.0), 'no_area_corroboration': np.float64(1.0)}
+
+== AREA SCORECARD
+ area                       Peenya Industrial Area   Whitefield Electronic City Phase 1     Kadugodi     Kengeri    Yelahanka   BTM Layout Marathahalli Koramangala Sarjapur Road    Jayanagar Indiranagar
+area_type                              Commercial  IT Corridor             IT Corridor  Residential  Semi-Urban  Residential  Residential        Mixed  Commercial         Mixed  Residential  Commercial
+units                                           6            7                       5            4           4            4            4            3           5             4            4           4
+units_ups                                       4            3                       2            2           2            2            2            1           2             2            1           2
+units_hybrid                                    2            3                       3            2           2            2            2            2           2             2            2           1
+units_gridtie                                 0.0          1.0                     0.0          0.0         0.0          0.0          0.0          0.0         1.0           0.0          1.0         1.0
+outage_events_per_unit                      263.0       217.43                   156.2        80.75        61.0        63.25         83.0         76.0        72.6          56.0        44.25        15.5
+outage_hours_per_unit                      177.08       123.24                   83.37        51.65       40.23        37.23        25.12        20.94       18.05         12.69         8.71        2.46
+outage_median_min                            30.0         25.0                    25.0         30.0        30.0         25.0         15.0         15.0        10.0          10.0         10.0        10.0
+outage_p90_min                               80.0         60.0                    60.0         74.0        78.5         70.0         35.0         30.0        30.0          25.0         20.0        15.0
+share_outages_over_60min                     0.19         0.09                     0.1         0.15        0.17         0.14         0.01          0.0         0.0           0.0          0.0         0.0
+evening_share_6to11pm                        0.28         0.24                    0.24         0.31        0.18          0.2         0.33         0.29        0.33           0.2         0.37        0.31
+lowv_events_per_unit                        36.67        30.43                    22.2        10.25        22.0        16.25        10.25         12.0        13.0           2.0          9.0        4.25
+avg_load_kwh_day                            12.38          9.7                    8.96        10.11        6.32         6.82         5.85        10.46       13.66          6.74         6.12        7.69
+pv_yield_kwh_per_kwp_day                     3.87         2.98                    2.99         2.96        3.25         2.59         3.33         3.17        4.15          2.15         3.66        3.67
+solar_not_delivering_units                    0.0          0.0                     1.0          0.0         0.0          1.0          0.0          0.0         1.0           0.0          0.0         0.0
+median_installed_va                        1825.0       2750.0                  1800.0       1600.0      1375.0       2425.0       1450.0       1800.0      3750.0        3750.0       2025.0      3375.0
+median_battery_kwh                            3.0          2.4                     1.8          2.4         1.5          3.3          2.1          2.4         4.2           4.8          3.6         4.8
+kwh_needed_median_outage                     0.26         0.17                    0.16         0.21        0.13         0.12         0.06         0.11        0.09          0.05         0.04        0.05
+kwh_needed_p90_outage                        0.69          0.4                    0.37         0.52        0.34         0.33         0.14         0.22        0.28          0.12         0.08        0.08
+pct_units_call_this_week                     50.0        42.86                    40.0         25.0        25.0         25.0          0.0        66.67        40.0          25.0         25.0        25.0

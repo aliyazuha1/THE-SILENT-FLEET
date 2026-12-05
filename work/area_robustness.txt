@@ -1,0 +1,31 @@
+Outage hours per unit by area under 4 definitions
+                         all_candidates  HIGH_only  no_area_corroboration  main_HIGH+MEDIUM
+area                                                                                       
+BTM Layout                         26.4       20.8                   24.0              25.1
+Electronic City Phase 1            84.1       78.5                   82.7              83.4
+Indiranagar                         3.2        1.2                    1.9               2.5
+Jayanagar                           9.9        6.1                    7.9               8.7
+Kadugodi                           52.3       49.5                   51.4              51.6
+Kengeri                            41.0       39.6                   40.1              40.2
+Koramangala                        18.8       13.9                   16.6              18.0
+Marathahalli                       22.1       16.1                   19.8              20.9
+Peenya Industrial Area            178.0      173.6                  176.1             177.1
+Sarjapur Road                      14.3        9.2                   11.6              12.7
+Whitefield                        124.0      119.8                  122.3             123.2
+Yelahanka                          38.0       35.8                   36.9              37.2
+
+Ranks
+                         all_candidates  HIGH_only  no_area_corroboration  main_HIGH+MEDIUM
+area                                                                                       
+BTM Layout                          7.0        7.0                    7.0               7.0
+Electronic City Phase 1             3.0        3.0                    3.0               3.0
+Indiranagar                        12.0       12.0                   12.0              12.0
+Jayanagar                          11.0       11.0                   11.0              11.0
+Kadugodi                            4.0        4.0                    4.0               4.0
+Kengeri                             5.0        5.0                    5.0               5.0
+Koramangala                         9.0        9.0                    9.0               9.0
+Marathahalli                        8.0        8.0                    8.0               8.0
+Peenya Industrial Area              1.0        1.0                    1.0               1.0
+Sarjapur Road                      10.0       10.0                   10.0              10.0
+Whitefield                          2.0        2.0                    2.0               2.0
+Yelahanka                           6.0        6.0                    6.0               6.0
